@@ -1,0 +1,1446 @@
+{
+  "id": "e4b2f3a3bdf0454b88c3c1d963540648",
+  "created_at": "2026-12-20T14:41:58+00:00",
+  "inputs": {
+    "companies": [
+      "Lenovo",
+      "Dell",
+      "HP Inc."
+    ],
+    "focus": "Lenovo",
+    "fy": 2026,
+    "metric": "revenue_growth",
+    "theme": "growth",
+    "ai_mode": "off",
+    "source_run": null
+  },
+  "snapshot": {
+    "pages": [
+      {
+        "section": "Executive Summary",
+        "title": "Lenovo led selected peers in growth and trailed on margin",
+        "entries": [
+          {
+            "kind": "Calculation",
+            "text": "Revenue growth was 20.26%.",
+            "refs": [
+              1
+            ]
+          },
+          {
+            "kind": "Disclosed figure",
+            "text": "The fiscal year ended 2026-03-31.",
+            "refs": [
+              1
+            ]
+          },
+          {
+            "kind": "Calculation",
+            "text": "Revenue growth was +20.26% and operating margin was 3.93%.",
+            "refs": [
+              1
+            ]
+          },
+          {
+            "kind": "Calculation",
+            "text": "Lenovo minus selected peers | Dell: growth +1.46 pp, operating margin -3.25 pp | HP Inc.: growth +10.80 pp, operating margin -1.21 pp.",
+            "refs": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "table": null,
+        "chart": null
+      },
+      {
+        "section": "Financial Performance",
+        "title": "Lenovo revenue growth rose over the period",
+        "entries": [
+          {
+            "kind": "Method",
+            "text": "(Revenue ÷ prior-year revenue − 1) × 100. As reported, including any fiscal week or FX effects.",
+            "refs": [
+              1,
+              4,
+              5
+            ]
+          }
+        ],
+        "table": null,
+        "chart": {
+          "label": "Revenue growth",
+          "unit": "%",
+          "categories": [
+            "FY2024",
+            "FY2025",
+            "FY2026"
+          ],
+          "values": [
+            -8.20553373057492,
+            21.477965659126717,
+            20.26375419372779
+          ],
+          "refs": [
+            1,
+            4,
+            5
+          ]
+        }
+      },
+      {
+        "section": "Competitive Benchmarking",
+        "title": "Lenovo posted the highest revenue growth in the sample",
+        "entries": [
+          {
+            "kind": "Scope",
+            "text": "Issuer fiscal years end on different dates. Compare the selected metric alongside its period end.",
+            "refs": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "table": {
+          "headers": [
+            "Issuer",
+            "Period end",
+            "Revenue growth (%)",
+            "Revenue YoY",
+            "Operating margin"
+          ],
+          "rows": [
+            [
+              "Lenovo",
+              "2026-03-31",
+              "20.26%",
+              "+20.26%",
+              "3.93%"
+            ],
+            [
+              "Dell",
+              "2026-01-30",
+              "18.80%",
+              "+18.80%",
+              "7.18%"
+            ],
+            [
+              "HP Inc.",
+              "2026-10-31",
+              "9.46%",
+              "+9.46%",
+              "5.13%"
+            ]
+          ],
+          "refs": [
+            1,
+            2,
+            3
+          ]
+        },
+        "chart": {
+          "label": "Revenue growth",
+          "unit": "%",
+          "categories": [
+            "Lenovo",
+            "Dell",
+            "HP Inc."
+          ],
+          "values": [
+            20.26375419372779,
+            18.80460828528676,
+            9.461976670585038
+          ],
+          "refs": [
+            1,
+            2,
+            3
+          ]
+        }
+      },
+      {
+        "section": "Business Segment Analysis",
+        "title": "ISG grew fastest while SSG earned the highest segment margin",
+        "entries": [
+          {
+            "kind": "Basis",
+            "text": "IDG includes PCs and other devices. Segment revenue includes intersegment sales.",
+            "refs": [
+              6,
+              7
+            ]
+          },
+          {
+            "kind": "Calculation",
+            "text": "ISG revenue grew 32.12% with a 0.38% margin. SSG's margin was 22.35% on USD 10.03bn of revenue.",
+            "refs": [
+              6,
+              7
+            ]
+          },
+          {
+            "kind": "Hypothesis",
+            "text": "Assess services attachment to AI infrastructure as a remedy for weak segment conversion.",
+            "refs": [
+              6,
+              7
+            ]
+          }
+        ],
+        "table": {
+          "headers": [
+            "Disclosed segment",
+            "Revenue (USD bn)",
+            "Revenue YoY",
+            "Result (USD bn)",
+            "Margin"
+          ],
+          "rows": [
+            [
+              "Intelligent Devices Group",
+              "58.94",
+              "+16.62%",
+              "4.22",
+              "7.16%"
+            ],
+            [
+              "Infrastructure Solutions Group",
+              "19.19",
+              "+32.12%",
+              "0.07",
+              "0.38%"
+            ],
+            [
+              "Solutions and Services Group",
+              "10.03",
+              "+18.58%",
+              "2.24",
+              "22.35%"
+            ]
+          ],
+          "refs": [
+            6,
+            7
+          ]
+        },
+        "chart": null
+      },
+      {
+        "section": "Revenue Growth Contribution",
+        "title": "IDG made the largest revenue contribution",
+        "entries": [
+          {
+            "kind": "Calculation",
+            "text": "The largest change was USD +8.40bn. Components plus the reconciliation item sum to USD +14.00bn of consolidated growth.",
+            "refs": [
+              1,
+              6,
+              7
+            ]
+          },
+          {
+            "kind": "Method",
+            "text": "Changes are in reported dollars. The bridge does not identify price, volume or foreign-exchange effects.",
+            "refs": [
+              1,
+              6,
+              7
+            ]
+          }
+        ],
+        "table": null,
+        "chart": {
+          "label": "Change in revenue",
+          "unit": "USD bn",
+          "categories": [
+            "IDG",
+            "ISG",
+            "SSG",
+            "Reconciliation"
+          ],
+          "values": [
+            8.401055,
+            4.6644739999999985,
+            1.5711899999999988,
+            -0.6391319999999996
+          ],
+          "refs": [
+            1,
+            6,
+            7
+          ]
+        }
+      },
+      {
+        "section": "Technology & Growth Drivers",
+        "title": "Portfolio disclosures show distinct routes to AI demand",
+        "entries": [
+          {
+            "kind": "Management disclosure",
+            "text": "Lenovo reported higher device-group revenue and highlighted premium and AI PCs. An AI PC price or margin bridge is unavailable.",
+            "refs": [
+              11
+            ]
+          },
+          {
+            "kind": "Management disclosure",
+            "text": "Lenovo reported launching Qira in April 2026, after the fiscal year end.",
+            "refs": [
+              12
+            ]
+          },
+          {
+            "kind": "Management disclosure",
+            "text": "Management reported strong AI server growth and disclosed a pipeline. Pipeline reflects prospective business.",
+            "refs": [
+              13
+            ]
+          },
+          {
+            "kind": "Management disclosure",
+            "text": "Lenovo describes TruScale as spanning design, deployment and ongoing management.",
+            "refs": [
+              14
+            ]
+          },
+          {
+            "kind": "Management disclosure",
+            "text": "Lenovo positions Hybrid AI across private and public environments.",
+            "refs": [
+              12
+            ]
+          },
+          {
+            "kind": "Management disclosure",
+            "text": "Dell began reporting AI-optimized servers separately in fiscal Q4.",
+            "refs": [
+              15
+            ]
+          },
+          {
+            "kind": "Management disclosure",
+            "text": "HP describes AI PCs, workstations, intelligent print and workplace tools.",
+            "refs": [
+              16
+            ]
+          }
+        ],
+        "table": null,
+        "chart": null
+      },
+      {
+        "section": "Strategic Risks and Opportunities",
+        "title": "Gross margin puts growth quality in focus",
+        "entries": [
+          {
+            "kind": "Risk to assess",
+            "text": "Differences in fiscal timing, foreign exchange and product mix limit peer comparisons.",
+            "refs": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "kind": "Management disclosure",
+            "text": "Lenovo attributed its year-on-year gross-margin decline to product mix and lower ISG profitability.",
+            "refs": [
+              17
+            ]
+          },
+          {
+            "kind": "Calculation",
+            "text": "Against Dell, the -3.25 pp operating margin difference equals -4.58 pp of gross margin less -1.33 pp of net operating expense burden.",
+            "refs": [
+              1,
+              2
+            ]
+          },
+          {
+            "kind": "Calculation",
+            "text": "Against HP Inc., the -1.21 pp operating margin difference equals -3.74 pp of gross margin less -2.53 pp of net operating expense burden.",
+            "refs": [
+              1,
+              3
+            ]
+          },
+          {
+            "kind": "Unresolved cause",
+            "text": "The arithmetic and Lenovo's own commentary do not establish the causes of the cross-company margin gap.",
+            "refs": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "table": null,
+        "chart": null
+      },
+      {
+        "section": "Strategic Implications",
+        "title": "Lenovo follow-up priorities for growth drivers",
+        "entries": [
+          {
+            "kind": "Strategic recommendation",
+            "text": "Use ISG margin and working capital alongside revenue when reviewing AI infrastructure growth.",
+            "refs": [
+              6,
+              7
+            ]
+          },
+          {
+            "kind": "Strategic recommendation",
+            "text": "Test SSG attachment to infrastructure deals using cohorts and renewal rates before scaling the offer.",
+            "refs": [
+              6,
+              7,
+              14
+            ]
+          }
+        ],
+        "table": null,
+        "chart": null
+      },
+      {
+        "section": "Recommended Follow-up Research",
+        "title": "Three evidence checks define the next review",
+        "entries": [
+          {
+            "kind": "Finance",
+            "text": "Reconcile changes in gross margin to price, volume and mix in the next filing.",
+            "refs": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "kind": "Infrastructure",
+            "text": "Track pipeline-to-order and order-to-revenue conversion alongside ISG margin and inventory.",
+            "refs": [
+              6,
+              7
+            ]
+          },
+          {
+            "kind": "Devices and services",
+            "text": "Request AI PC mix, prices, service attachment and renewals before assessing Hybrid AI monetization.",
+            "refs": [
+              11,
+              13,
+              17
+            ]
+          }
+        ],
+        "table": null,
+        "chart": null
+      },
+      {
+        "section": "Appendix · Peer segments",
+        "title": "Dell segment reporting basis",
+        "entries": [
+          {
+            "kind": "Basis",
+            "text": "CSG covers client devices and related offerings. ISG includes servers, networking and storage.",
+            "refs": [
+              8,
+              9
+            ]
+          }
+        ],
+        "table": {
+          "headers": [
+            "Disclosed segment",
+            "Revenue (USD bn)",
+            "Revenue YoY",
+            "Result (USD bn)",
+            "Margin"
+          ],
+          "rows": [
+            [
+              "Infrastructure Solutions Group",
+              "60.83",
+              "+39.53%",
+              "7.11",
+              "11.69%"
+            ],
+            [
+              "Client Solutions Group",
+              "50.98",
+              "+5.35%",
+              "2.83",
+              "5.56%"
+            ]
+          ],
+          "refs": [
+            8,
+            9
+          ]
+        },
+        "chart": null
+      },
+      {
+        "section": "Appendix · Peer segments",
+        "title": "HP Inc. segment reporting basis",
+        "entries": [
+          {
+            "kind": "Basis",
+            "text": "Personal Systems covers PCs and related offerings. Printing is a distinct segment.",
+            "refs": [
+              10
+            ]
+          },
+          {
+            "kind": "NM",
+            "text": "Corporate Investments: The segment revenue base is below USD 10m. Raw USD -106m result and USD 1m revenue retained.",
+            "refs": [
+              10
+            ]
+          }
+        ],
+        "table": {
+          "headers": [
+            "Disclosed segment",
+            "Revenue (USD bn)",
+            "Revenue YoY",
+            "Result (USD bn)",
+            "Margin"
+          ],
+          "rows": [
+            [
+              "Personal Systems",
+              "43.98",
+              "+14.14%",
+              "1.93",
+              "4.38%"
+            ],
+            [
+              "Printing",
+              "16.55",
+              "-1.30%",
+              "3.08",
+              "18.60%"
+            ],
+            [
+              "Corporate Investments",
+              "0.00",
+              "N/A",
+              "-0.11",
+              "NM"
+            ]
+          ],
+          "refs": [
+            10
+          ]
+        },
+        "chart": null
+      },
+      {
+        "section": "Sources & Methodology",
+        "title": "Periods, definitions and filing links",
+        "entries": [
+          {
+            "kind": "Metric",
+            "text": "Revenue growth (%). (Revenue ÷ prior-year revenue − 1) × 100. As reported, including any fiscal week or FX effects.",
+            "refs": [
+              1
+            ]
+          },
+          {
+            "kind": "Sources",
+            "text": "Bracketed numbers identify source links in the following appendix. Segment figures follow each issuer's filing scope.",
+            "refs": []
+          }
+        ],
+        "table": null,
+        "chart": null
+      },
+      {
+        "section": "Sources & Methodology",
+        "title": "Issuer scope and ratio conventions",
+        "entries": [
+          {
+            "kind": "Lenovo",
+            "text": "HKFRS. Fiscal labels use the end year, so FY2026 corresponds to FY2025/26.",
+            "refs": [
+              1
+            ]
+          },
+          {
+            "kind": "Dell",
+            "text": "US GAAP. FY2024 uses revised figures in the FY2025 filing. FY2024–FY2026 had 52 weeks each. FY2023 had 53 weeks.",
+            "refs": [
+              2
+            ]
+          },
+          {
+            "kind": "HP Inc.",
+            "text": "US GAAP. The FY2026 segment note reflects the move of Print-as-a-Service from Corporate Investments to Printing and recasts both prior years. Consolidated figures were unaffected.",
+            "refs": [
+              3
+            ]
+          },
+          {
+            "kind": "Ratio policy",
+            "text": "N/A: missing or zero denominators. NM: negative bases, bases below USD 10m or extreme segment ratios. Audit JSON retains raw figures and reasons.",
+            "refs": []
+          }
+        ],
+        "table": null,
+        "chart": null
+      }
+    ],
+    "sources": [
+      {
+        "title": "Lenovo FY2025/26 Annual Results Announcement",
+        "locator": "income",
+        "url": "https://doc.irasia.com/listco/hk/lenovo/annual/2026/res.pdf#page=18"
+      },
+      {
+        "title": "Dell FY2026 Form 10-K",
+        "locator": "income",
+        "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000008/dell-20260130.htm#ieecfa9cdffdd430cb1da4c02ab2461d3_31"
+      },
+      {
+        "title": "HP Inc. FY2026 Form 10-K",
+        "locator": "income",
+        "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721726000057/hpq-20261031.htm#i1a17ed26632841f8b12a2e0c746799d6_94"
+      },
+      {
+        "title": "Lenovo FY2024/25 Annual Results Announcement",
+        "locator": "income",
+        "url": "https://doc.irasia.com/listco/hk/lenovo/annual/2025/res.pdf#page=18"
+      },
+      {
+        "title": "Lenovo FY2023/24 Annual Results Announcement",
+        "locator": "income",
+        "url": "https://doc.irasia.com/listco/hk/lenovo/annual/2024/res.pdf#page=18"
+      },
+      {
+        "title": "Lenovo FY2025/26 Annual Results Announcement",
+        "locator": "segments",
+        "url": "https://doc.irasia.com/listco/hk/lenovo/annual/2026/res.pdf#page=25"
+      },
+      {
+        "title": "Lenovo FY2024/25 Annual Results Announcement",
+        "locator": "segments",
+        "url": "https://doc.irasia.com/listco/hk/lenovo/annual/2025/res.pdf#page=25"
+      },
+      {
+        "title": "Dell FY2026 Form 10-K",
+        "locator": "segments",
+        "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000008/dell-20260130.htm#ieecfa9cdffdd430cb1da4c02ab2461d3_103"
+      },
+      {
+        "title": "Dell FY2025 Form 10-K",
+        "locator": "segments",
+        "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199625000034/dell-20250131.htm#ib762dd1709394243afecfaaebb63008b_112"
+      },
+      {
+        "title": "HP Inc. FY2026 Form 10-K",
+        "locator": "segments",
+        "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721726000057/hpq-20261031.htm#i1a17ed26632841f8b12a2e0c746799d6_115"
+      },
+      {
+        "title": "Lenovo FY2025/26 Annual Results Announcement",
+        "locator": "Intelligent Devices Group, PDF page 3",
+        "url": "https://doc.irasia.com/listco/hk/lenovo/annual/2026/res.pdf#page=3",
+        "document_sha256": "b37d106d62e479cae9765a8cf0e7bffa8bbf49e1e8b1c3c1d0be26d4df12e30c",
+        "published": "2026-05-22",
+        "claim_type": "issuer commentary",
+        "update_status": "verified filing snapshot"
+      },
+      {
+        "title": "Lenovo FY2025/26 Annual Results Announcement",
+        "locator": "Outlook, PDF page 6",
+        "url": "https://doc.irasia.com/listco/hk/lenovo/annual/2026/res.pdf#page=6",
+        "document_sha256": "b37d106d62e479cae9765a8cf0e7bffa8bbf49e1e8b1c3c1d0be26d4df12e30c",
+        "published": "2026-05-22",
+        "claim_type": "post-year-end product event",
+        "update_status": "verified filing snapshot"
+      },
+      {
+        "title": "Lenovo FY2025/26 Annual Results Announcement",
+        "locator": "Infrastructure Solutions Group, PDF page 4",
+        "url": "https://doc.irasia.com/listco/hk/lenovo/annual/2026/res.pdf#page=4",
+        "document_sha256": "b37d106d62e479cae9765a8cf0e7bffa8bbf49e1e8b1c3c1d0be26d4df12e30c",
+        "published": "2026-05-22",
+        "claim_type": "historical and pipeline commentary",
+        "update_status": "verified filing snapshot"
+      },
+      {
+        "title": "Lenovo FY2025/26 Annual Results Announcement",
+        "locator": "Solutions and Services Group, PDF page 5",
+        "url": "https://doc.irasia.com/listco/hk/lenovo/annual/2026/res.pdf#page=5",
+        "document_sha256": "b37d106d62e479cae9765a8cf0e7bffa8bbf49e1e8b1c3c1d0be26d4df12e30c",
+        "published": "2026-05-22",
+        "claim_type": "issuer commentary",
+        "update_status": "verified filing snapshot"
+      },
+      {
+        "title": "Dell FY2026 Form 10-K",
+        "locator": "Item 1, Products and Services",
+        "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000008/dell-20260130.htm#ieecfa9cdffdd430cb1da4c02ab2461d3_1099511629689",
+        "document_sha256": "5b23209fdb31b9906a6d8ee7bb5b656598207ce09415cb50784d4326e7dc7417",
+        "published": "2026-03-16",
+        "claim_type": "issuer commentary",
+        "update_status": "verified filing snapshot"
+      },
+      {
+        "title": "HP Inc. FY2026 Form 10-K",
+        "locator": "Item 1, Business",
+        "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721726000057/hpq-20261031.htm#i1a17ed26632841f8b12a2e0c746799d6_13",
+        "document_sha256": "15a2adbad1a6fd87a4eb41b147924ed792983de092d848ea50bba5ebebe46145",
+        "published": "2026-12-04",
+        "claim_type": "issuer commentary",
+        "update_status": "verified filing snapshot"
+      },
+      {
+        "title": "Lenovo FY2025/26 Annual Results Announcement",
+        "locator": "Financial Review, PDF page 7",
+        "url": "https://doc.irasia.com/listco/hk/lenovo/annual/2026/res.pdf#page=7",
+        "document_sha256": "b37d106d62e479cae9765a8cf0e7bffa8bbf49e1e8b1c3c1d0be26d4df12e30c",
+        "published": "2026-05-22",
+        "claim_type": "issuer commentary",
+        "update_status": "verified filing snapshot"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "Lenovo-2026-revenue_growth",
+        "company": "Lenovo",
+        "fy": 2026,
+        "topic": "finance",
+        "kind": "Calculation",
+        "text": "Revenue growth: +20.26% (fiscal year ended 2026-03-31). (Revenue ÷ prior-year revenue − 1) × 100. As reported, including any fiscal week or FX effects.",
+        "references": [
+          {
+            "title": "Lenovo FY2025/26 Annual Results Announcement",
+            "locator": "income",
+            "url": "https://doc.irasia.com/listco/hk/lenovo/annual/2026/res.pdf#page=18"
+          }
+        ]
+      },
+      {
+        "id": "Lenovo-2026-operating_margin",
+        "company": "Lenovo",
+        "fy": 2026,
+        "topic": "finance",
+        "kind": "Calculation",
+        "text": "Operating margin: 3.93% (fiscal year ended 2026-03-31). Operating profit ÷ revenue × 100.",
+        "references": [
+          {
+            "title": "Lenovo FY2025/26 Annual Results Announcement",
+            "locator": "income",
+            "url": "https://doc.irasia.com/listco/hk/lenovo/annual/2026/res.pdf#page=18"
+          }
+        ]
+      },
+      {
+        "id": "Lenovo-2026-revenue",
+        "company": "Lenovo",
+        "fy": 2026,
+        "topic": "finance",
+        "kind": "Disclosed figure",
+        "text": "Revenue: USD 83.07 bn (fiscal year ended 2026-03-31). Consolidated as-reported revenue.",
+        "references": [
+          {
+            "title": "Lenovo FY2025/26 Annual Results Announcement",
+            "locator": "income",
+            "url": "https://doc.irasia.com/listco/hk/lenovo/annual/2026/res.pdf#page=18"
+          }
+        ]
+      },
+      {
+        "id": "Dell-2026-revenue_growth",
+        "company": "Dell",
+        "fy": 2026,
+        "topic": "finance",
+        "kind": "Calculation",
+        "text": "Revenue growth: +18.80% (fiscal year ended 2026-01-30). (Revenue ÷ prior-year revenue − 1) × 100. As reported, including any fiscal week or FX effects.",
+        "references": [
+          {
+            "title": "Dell FY2026 Form 10-K",
+            "locator": "income",
+            "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000008/dell-20260130.htm#ieecfa9cdffdd430cb1da4c02ab2461d3_31"
+          }
+        ]
+      },
+      {
+        "id": "Dell-2026-operating_margin",
+        "company": "Dell",
+        "fy": 2026,
+        "topic": "finance",
+        "kind": "Calculation",
+        "text": "Operating margin: 7.18% (fiscal year ended 2026-01-30). Operating profit ÷ revenue × 100.",
+        "references": [
+          {
+            "title": "Dell FY2026 Form 10-K",
+            "locator": "income",
+            "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000008/dell-20260130.htm#ieecfa9cdffdd430cb1da4c02ab2461d3_31"
+          }
+        ]
+      },
+      {
+        "id": "HP Inc.-2026-revenue_growth",
+        "company": "HP Inc.",
+        "fy": 2026,
+        "topic": "finance",
+        "kind": "Calculation",
+        "text": "Revenue growth: +9.46% (fiscal year ended 2026-10-31). (Revenue ÷ prior-year revenue − 1) × 100. As reported, including any fiscal week or FX effects.",
+        "references": [
+          {
+            "title": "HP Inc. FY2026 Form 10-K",
+            "locator": "income",
+            "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721726000057/hpq-20261031.htm#i1a17ed26632841f8b12a2e0c746799d6_94"
+          }
+        ]
+      },
+      {
+        "id": "HP Inc.-2026-operating_margin",
+        "company": "HP Inc.",
+        "fy": 2026,
+        "topic": "finance",
+        "kind": "Calculation",
+        "text": "Operating margin: 5.13% (fiscal year ended 2026-10-31). Operating profit ÷ revenue × 100.",
+        "references": [
+          {
+            "title": "HP Inc. FY2026 Form 10-K",
+            "locator": "income",
+            "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721726000057/hpq-20261031.htm#i1a17ed26632841f8b12a2e0c746799d6_94"
+          }
+        ]
+      },
+      {
+        "id": "Lenovo-2024-revenue_growth",
+        "company": "Lenovo",
+        "fy": 2024,
+        "topic": "finance",
+        "kind": "Calculation",
+        "text": "Revenue growth: -8.21% (fiscal year ended 2024-03-31). (Revenue ÷ prior-year revenue − 1) × 100. As reported, including any fiscal week or FX effects.",
+        "references": [
+          {
+            "title": "Lenovo FY2024/25 Annual Results Announcement",
+            "locator": "income",
+            "url": "https://doc.irasia.com/listco/hk/lenovo/annual/2025/res.pdf#page=18"
+          },
+          {
+            "title": "Lenovo FY2023/24 Annual Results Announcement",
+            "locator": "income",
+            "url": "https://doc.irasia.com/listco/hk/lenovo/annual/2024/res.pdf#page=18"
+          }
+        ]
+      },
+      {
+        "id": "Lenovo-2025-revenue_growth",
+        "company": "Lenovo",
+        "fy": 2025,
+        "topic": "finance",
+        "kind": "Calculation",
+        "text": "Revenue growth: +21.48% (fiscal year ended 2025-03-31). (Revenue ÷ prior-year revenue − 1) × 100. As reported, including any fiscal week or FX effects.",
+        "references": [
+          {
+            "title": "Lenovo FY2024/25 Annual Results Announcement",
+            "locator": "income",
+            "url": "https://doc.irasia.com/listco/hk/lenovo/annual/2025/res.pdf#page=18"
+          }
+        ]
+      },
+      {
+        "id": "L26-IDG",
+        "company": "Lenovo",
+        "fy": 2026,
+        "topic": "driver",
+        "kind": "Management disclosure",
+        "text": "IDG revenue increased to US$58.9 billion for the full year, representing 17 percent year-on-year growth, with operating margins well maintained at 7.2 percent. The Group reinforced its global leadership across both Consumer and Commercial PCs, AI PCs, premium PCs, and gaming PCs, while adjacencies revenue accelerated by double digits year-on-year with a clear margin uplift.",
+        "references": [
+          {
+            "title": "Lenovo FY2025/26 Annual Results Announcement",
+            "locator": "Intelligent Devices Group, PDF page 3",
+            "url": "https://doc.irasia.com/listco/hk/lenovo/annual/2026/res.pdf#page=3",
+            "document_sha256": "b37d106d62e479cae9765a8cf0e7bffa8bbf49e1e8b1c3c1d0be26d4df12e30c",
+            "published": "2026-05-22",
+            "claim_type": "issuer commentary",
+            "update_status": "verified filing snapshot"
+          }
+        ]
+      },
+      {
+        "id": "L26-QIRA",
+        "company": "Lenovo",
+        "fy": 2026,
+        "topic": "strategy",
+        "kind": "Management disclosure",
+        "text": "In Personal AI, the Group officially rolled out cross-device intelligence across its ecosystem through Qira in April 2026.",
+        "references": [
+          {
+            "title": "Lenovo FY2025/26 Annual Results Announcement",
+            "locator": "Outlook, PDF page 6",
+            "url": "https://doc.irasia.com/listco/hk/lenovo/annual/2026/res.pdf#page=6",
+            "document_sha256": "b37d106d62e479cae9765a8cf0e7bffa8bbf49e1e8b1c3c1d0be26d4df12e30c",
+            "published": "2026-05-22",
+            "claim_type": "post-year-end product event",
+            "update_status": "verified filing snapshot"
+          }
+        ]
+      },
+      {
+        "id": "L26-PIPE",
+        "company": "Lenovo",
+        "fy": 2026,
+        "topic": "driver",
+        "kind": "Management disclosure",
+        "text": "Driven by strong AI momentum across both CSP and Enterprise&SMB, full-year AI server revenue delivered high-double-digit year-on-year growth, with the AI server pipeline expanding to US$21 billion exiting the year.",
+        "references": [
+          {
+            "title": "Lenovo FY2025/26 Annual Results Announcement",
+            "locator": "Infrastructure Solutions Group, PDF page 4",
+            "url": "https://doc.irasia.com/listco/hk/lenovo/annual/2026/res.pdf#page=4",
+            "document_sha256": "b37d106d62e479cae9765a8cf0e7bffa8bbf49e1e8b1c3c1d0be26d4df12e30c",
+            "published": "2026-05-22",
+            "claim_type": "historical and pipeline commentary",
+            "update_status": "verified filing snapshot"
+          }
+        ]
+      },
+      {
+        "id": "L26-SSG",
+        "company": "Lenovo",
+        "fy": 2026,
+        "topic": "strategy",
+        "kind": "Management disclosure",
+        "text": "TruScale is a key growth driver and central to how Lenovo is moving up the AI value chain, enabling customers to move from infrastructure to AI in production through an end-to-end model spanning design, build, and ongoing management.",
+        "references": [
+          {
+            "title": "Lenovo FY2025/26 Annual Results Announcement",
+            "locator": "Solutions and Services Group, PDF page 5",
+            "url": "https://doc.irasia.com/listco/hk/lenovo/annual/2026/res.pdf#page=5",
+            "document_sha256": "b37d106d62e479cae9765a8cf0e7bffa8bbf49e1e8b1c3c1d0be26d4df12e30c",
+            "published": "2026-05-22",
+            "claim_type": "issuer commentary",
+            "update_status": "verified filing snapshot"
+          }
+        ]
+      },
+      {
+        "id": "L26-HYBRID",
+        "company": "Lenovo",
+        "fy": 2026,
+        "topic": "strategy",
+        "kind": "Management disclosure",
+        "text": "Lenovo’s Hybrid AI platforms integrate private and public AI environments, helping customers reduce time to first token, improve token efficiency and maximize value per token.",
+        "references": [
+          {
+            "title": "Lenovo FY2025/26 Annual Results Announcement",
+            "locator": "Outlook, PDF page 6",
+            "url": "https://doc.irasia.com/listco/hk/lenovo/annual/2026/res.pdf#page=6",
+            "document_sha256": "b37d106d62e479cae9765a8cf0e7bffa8bbf49e1e8b1c3c1d0be26d4df12e30c",
+            "published": "2026-05-22",
+            "claim_type": "product positioning",
+            "update_status": "verified filing snapshot"
+          }
+        ]
+      },
+      {
+        "id": "D26-AI",
+        "company": "Dell",
+        "fy": 2026,
+        "topic": "strategy",
+        "kind": "Management disclosure",
+        "text": "Given the scale and growth of our AI-optimized servers business, effective in the fourth quarter of Fiscal 2026, we disaggregated our servers and networking offerings within revenue by major product category into AI-optimized servers offerings and traditional servers and networking offerings.",
+        "references": [
+          {
+            "title": "Dell FY2026 Form 10-K",
+            "locator": "Item 1, Products and Services",
+            "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000008/dell-20260130.htm#ieecfa9cdffdd430cb1da4c02ab2461d3_1099511629689",
+            "document_sha256": "5b23209fdb31b9906a6d8ee7bb5b656598207ce09415cb50784d4326e7dc7417",
+            "published": "2026-03-16",
+            "claim_type": "issuer commentary",
+            "update_status": "verified filing snapshot"
+          }
+        ]
+      },
+      {
+        "id": "H26-AI",
+        "company": "HP Inc.",
+        "fy": 2026,
+        "topic": "strategy",
+        "kind": "Management disclosure",
+        "text": "Our AI enabled portfolio includes AI PCs and workstations, intelligent print capabilities, and workplace solutions designed to simplify workflows and enhance productivity.",
+        "references": [
+          {
+            "title": "HP Inc. FY2026 Form 10-K",
+            "locator": "Item 1, Business",
+            "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721726000057/hpq-20261031.htm#i1a17ed26632841f8b12a2e0c746799d6_13",
+            "document_sha256": "15a2adbad1a6fd87a4eb41b147924ed792983de092d848ea50bba5ebebe46145",
+            "published": "2026-12-04",
+            "claim_type": "issuer commentary",
+            "update_status": "verified filing snapshot"
+          }
+        ]
+      },
+      {
+        "id": "L26-GROUP",
+        "company": "Lenovo",
+        "fy": 2026,
+        "topic": "driver",
+        "kind": "Management disclosure",
+        "text": "The Group achieved strong double-digit year-on-year revenue growth across all three Business Groups, underpinned by accelerating momentum in AI-driven growth across our entire product and services portfolio.",
+        "references": [
+          {
+            "title": "Lenovo FY2025/26 Annual Results Announcement",
+            "locator": "Business Review, PDF page 3",
+            "url": "https://doc.irasia.com/listco/hk/lenovo/annual/2026/res.pdf#page=3",
+            "document_sha256": "b37d106d62e479cae9765a8cf0e7bffa8bbf49e1e8b1c3c1d0be26d4df12e30c",
+            "published": "2026-05-22",
+            "claim_type": "issuer commentary",
+            "update_status": "verified filing snapshot"
+          }
+        ]
+      },
+      {
+        "id": "L26-ISG",
+        "company": "Lenovo",
+        "fy": 2026,
+        "topic": "driver",
+        "kind": "Management disclosure",
+        "text": "ISG delivered a record full-year revenue of US$19.2 billion, up 32 percent year-on-year, and achieved a full-year operating profit of US$73 million, marking clear transformation progress toward sustainable growth and profitability.",
+        "references": [
+          {
+            "title": "Lenovo FY2025/26 Annual Results Announcement",
+            "locator": "Infrastructure Solutions Group, PDF page 4",
+            "url": "https://doc.irasia.com/listco/hk/lenovo/annual/2026/res.pdf#page=4",
+            "document_sha256": "b37d106d62e479cae9765a8cf0e7bffa8bbf49e1e8b1c3c1d0be26d4df12e30c",
+            "published": "2026-05-22",
+            "claim_type": "issuer commentary",
+            "update_status": "verified filing snapshot"
+          }
+        ]
+      },
+      {
+        "id": "L26-MIX",
+        "company": "Lenovo",
+        "fy": 2026,
+        "topic": "driver",
+        "kind": "Management disclosure",
+        "text": "When compared to last year, gross profit margin eroded by 0.7 percentage points to 15.4 percent mainly due to the change in product mix and the lower profitability in ISG business; profit attributable to equity holders for the year increased by US$528 million to approximately US$1,912 million.",
+        "references": [
+          {
+            "title": "Lenovo FY2025/26 Annual Results Announcement",
+            "locator": "Financial Review, PDF page 7",
+            "url": "https://doc.irasia.com/listco/hk/lenovo/annual/2026/res.pdf#page=7",
+            "document_sha256": "b37d106d62e479cae9765a8cf0e7bffa8bbf49e1e8b1c3c1d0be26d4df12e30c",
+            "published": "2026-05-22",
+            "claim_type": "issuer commentary",
+            "update_status": "verified filing snapshot"
+          }
+        ]
+      },
+      {
+        "id": "Lenovo-2026-gross_margin",
+        "company": "Lenovo",
+        "fy": 2026,
+        "topic": "finance",
+        "kind": "Calculation",
+        "text": "Gross margin: 15.42% (fiscal year ended 2026-03-31). Gross profit ÷ revenue × 100.",
+        "references": [
+          {
+            "title": "Lenovo FY2025/26 Annual Results Announcement",
+            "locator": "income",
+            "url": "https://doc.irasia.com/listco/hk/lenovo/annual/2026/res.pdf#page=18"
+          }
+        ]
+      },
+      {
+        "id": "Dell-2026-gross_margin",
+        "company": "Dell",
+        "fy": 2026,
+        "topic": "finance",
+        "kind": "Calculation",
+        "text": "Gross margin: 20.00% (fiscal year ended 2026-01-30). Gross profit ÷ revenue × 100.",
+        "references": [
+          {
+            "title": "Dell FY2026 Form 10-K",
+            "locator": "income",
+            "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000008/dell-20260130.htm#ieecfa9cdffdd430cb1da4c02ab2461d3_31"
+          }
+        ]
+      },
+      {
+        "id": "HP Inc.-2026-gross_margin",
+        "company": "HP Inc.",
+        "fy": 2026,
+        "topic": "finance",
+        "kind": "Calculation",
+        "text": "Gross margin: 19.16% (fiscal year ended 2026-10-31). Gross profit ÷ revenue × 100.",
+        "references": [
+          {
+            "title": "HP Inc. FY2026 Form 10-K",
+            "locator": "income",
+            "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721726000057/hpq-20261031.htm#i1a17ed26632841f8b12a2e0c746799d6_94"
+          }
+        ]
+      }
+    ],
+    "ai": null,
+    "segment_ratio_quality": [
+      {
+        "issuer": "HP Inc.",
+        "segment": "Corporate Investments",
+        "metric": "growth",
+        "value_pct": null,
+        "base_usd_m": 0.0,
+        "status": "N/A",
+        "reason": "The denominator is zero."
+      },
+      {
+        "issuer": "HP Inc.",
+        "segment": "Corporate Investments",
+        "metric": "margin",
+        "value_pct": -10600.0,
+        "base_usd_m": 1.0,
+        "status": "NM",
+        "reason": "The segment revenue base is below USD 10m."
+      }
+    ],
+    "financial_inputs": [
+      {
+        "company": "Lenovo",
+        "fy": 2024,
+        "period_end": "2024-03-31T00:00:00.000",
+        "currency": "USD",
+        "source_id": "L25",
+        "revenue": 56863.784,
+        "cost_of_revenue": 47060.601,
+        "gross_profit": 9803.183,
+        "operating_profit": 2005.784,
+        "net_profit": 1102.312,
+        "rd": 2027.532,
+        "operating_cash": 2010.991,
+        "capital_investment": 1285.897,
+        "segment_bridge": -4129.905,
+        "prior_revenue": 61946.854,
+        "prior_source_id": "L24",
+        "segment_source_id": "L25",
+        "revenue_growth": -8.2055337306,
+        "gross_margin": 17.2397654718,
+        "operating_margin": 3.5273487955,
+        "rd_intensity": 3.5655945795,
+        "fcf": 725.094
+      },
+      {
+        "company": "Lenovo",
+        "fy": 2025,
+        "period_end": "2025-03-31T00:00:00.000",
+        "currency": "USD",
+        "source_id": "L25",
+        "revenue": 69076.968,
+        "cost_of_revenue": 57979.358,
+        "gross_profit": 11097.61,
+        "operating_profit": 2164.153,
+        "net_profit": 1461.952,
+        "rd": 2288.204,
+        "operating_cash": 1099.822,
+        "capital_investment": 1151.152,
+        "segment_bridge": -4437.734,
+        "prior_revenue": 56863.784,
+        "prior_source_id": "L25",
+        "segment_source_id": "L25",
+        "revenue_growth": 21.4779656591,
+        "gross_margin": 16.0655719574,
+        "operating_margin": 3.1329588757,
+        "rd_intensity": 3.3125426119,
+        "fcf": -51.33
+      },
+      {
+        "company": "Dell",
+        "fy": 2024,
+        "period_end": "2024-02-02T00:00:00.000",
+        "currency": "USD",
+        "source_id": "D25",
+        "revenue": 88425.0,
+        "cost_of_revenue": 67356.0,
+        "gross_profit": 21069.0,
+        "operating_profit": 5411.0,
+        "net_profit": 3372.0,
+        "rd": 2801.0,
+        "operating_cash": 8676.0,
+        "capital_investment": 2756.0,
+        "segment_bridge": 5624.0,
+        "prior_revenue": 102301.0,
+        "prior_source_id": "D25",
+        "segment_source_id": "D25",
+        "revenue_growth": -13.5638947811,
+        "gross_margin": 23.8269720102,
+        "operating_margin": 6.1193101498,
+        "rd_intensity": 3.1676562058,
+        "fcf": 5920.0
+      },
+      {
+        "company": "Dell",
+        "fy": 2025,
+        "period_end": "2025-01-31T00:00:00.000",
+        "currency": "USD",
+        "source_id": "D25",
+        "revenue": 95567.0,
+        "cost_of_revenue": 74317.0,
+        "gross_profit": 21250.0,
+        "operating_profit": 6237.0,
+        "net_profit": 4576.0,
+        "rd": 3061.0,
+        "operating_cash": 4521.0,
+        "capital_investment": 2652.0,
+        "segment_bridge": 3581.0,
+        "prior_revenue": 88425.0,
+        "prior_source_id": "D25",
+        "segment_source_id": "D25",
+        "revenue_growth": 8.0769013288,
+        "gross_margin": 22.235708979,
+        "operating_margin": 6.5263113836,
+        "rd_intensity": 3.2029884793,
+        "fcf": 1869.0
+      },
+      {
+        "company": "HP Inc.",
+        "fy": 2024,
+        "period_end": "2024-10-31T00:00:00.000",
+        "currency": "USD",
+        "source_id": "H25",
+        "revenue": 53559.0,
+        "cost_of_revenue": 41741.0,
+        "gross_profit": 11818.0,
+        "operating_profit": 3818.0,
+        "net_profit": 2775.0,
+        "rd": 1640.0,
+        "operating_cash": 3749.0,
+        "capital_investment": 592.0,
+        "segment_bridge": 1.0,
+        "prior_revenue": 53718.0,
+        "prior_source_id": "H25",
+        "segment_source_id": "H26",
+        "revenue_growth": -0.2959901709,
+        "gross_margin": 22.0653858362,
+        "operating_margin": 7.1285871656,
+        "rd_intensity": 3.0620437275,
+        "fcf": 3157.0
+      },
+      {
+        "company": "HP Inc.",
+        "fy": 2025,
+        "period_end": "2025-10-31T00:00:00.000",
+        "currency": "USD",
+        "source_id": "H25",
+        "revenue": 55295.0,
+        "cost_of_revenue": 43903.0,
+        "gross_profit": 11392.0,
+        "operating_profit": 3174.0,
+        "net_profit": 2529.0,
+        "rd": 1602.0,
+        "operating_cash": 3697.0,
+        "capital_investment": 897.0,
+        "segment_bridge": -1.0,
+        "prior_revenue": 53559.0,
+        "prior_source_id": "H25",
+        "segment_source_id": "H26",
+        "revenue_growth": 3.2412853115,
+        "gross_margin": 20.6022244326,
+        "operating_margin": 5.7401211683,
+        "rd_intensity": 2.8971878108,
+        "fcf": 2800.0
+      },
+      {
+        "company": "Lenovo",
+        "fy": 2026,
+        "period_end": "2026-03-31T00:00:00.000",
+        "currency": "USD",
+        "source_id": "L26",
+        "revenue": 83074.555,
+        "cost_of_revenue": 70265.133,
+        "gross_profit": 12809.422,
+        "operating_profit": 3261.743,
+        "net_profit": 2159.913,
+        "rd": 2490.403,
+        "operating_cash": 4023.705,
+        "capital_investment": 1858.974,
+        "segment_bridge": -5076.866,
+        "prior_revenue": 69076.968,
+        "prior_source_id": "L26",
+        "segment_source_id": "L26",
+        "revenue_growth": 20.2637541937,
+        "gross_margin": 15.419188222,
+        "operating_margin": 3.9262840469,
+        "rd_intensity": 2.9977927658,
+        "fcf": 2164.731
+      },
+      {
+        "company": "Dell",
+        "fy": 2026,
+        "period_end": "2026-01-30T00:00:00.000",
+        "currency": "USD",
+        "source_id": "D26",
+        "revenue": 113538.0,
+        "cost_of_revenue": 90831.0,
+        "gross_profit": 22707.0,
+        "operating_profit": 8149.0,
+        "net_profit": 5936.0,
+        "rd": 3142.0,
+        "operating_cash": 11185.0,
+        "capital_investment": 2633.0,
+        "segment_bridge": 1728.0,
+        "prior_revenue": 95567.0,
+        "prior_source_id": "D26",
+        "segment_source_id": "D26",
+        "revenue_growth": 18.8046082853,
+        "gross_margin": 19.9994715426,
+        "operating_margin": 7.1773326992,
+        "rd_intensity": 2.7673554229,
+        "fcf": 8552.0
+      },
+      {
+        "company": "HP Inc.",
+        "fy": 2026,
+        "period_end": "2026-10-31T00:00:00.000",
+        "currency": "USD",
+        "source_id": "H26",
+        "revenue": 60527.0,
+        "cost_of_revenue": 48931.0,
+        "gross_profit": 11596.0,
+        "operating_profit": 3107.0,
+        "net_profit": 2425.0,
+        "rd": 1597.0,
+        "operating_cash": 3976.0,
+        "capital_investment": 791.0,
+        "segment_bridge": -2.0,
+        "prior_revenue": 55295.0,
+        "prior_source_id": "H26",
+        "segment_source_id": "H26",
+        "revenue_growth": 9.4619766706,
+        "gross_margin": 19.1583921225,
+        "operating_margin": 5.1332463198,
+        "rd_intensity": 2.6384919127,
+        "fcf": 3185.0
+      }
+    ],
+    "segment_inputs": [
+      {
+        "company": "Lenovo",
+        "fy": 2025,
+        "segment": "Intelligent Devices Group",
+        "revenue": 50534.35,
+        "segment_profit": 3622.559
+      },
+      {
+        "company": "Lenovo",
+        "fy": 2025,
+        "segment": "Infrastructure Solutions Group",
+        "revenue": 14523.268,
+        "segment_profit": -68.501
+      },
+      {
+        "company": "Lenovo",
+        "fy": 2025,
+        "segment": "Solutions and Services Group",
+        "revenue": 8457.084,
+        "segment_profit": 1784.832
+      },
+      {
+        "company": "Dell",
+        "fy": 2025,
+        "segment": "Infrastructure Solutions Group",
+        "revenue": 43593.0,
+        "segment_profit": 5579.0
+      },
+      {
+        "company": "Dell",
+        "fy": 2025,
+        "segment": "Client Solutions Group",
+        "revenue": 48393.0,
+        "segment_profit": 2972.0
+      },
+      {
+        "company": "HP Inc.",
+        "fy": 2025,
+        "segment": "Personal Systems",
+        "revenue": 38532.0,
+        "segment_profit": 2054.0
+      },
+      {
+        "company": "HP Inc.",
+        "fy": 2025,
+        "segment": "Printing",
+        "revenue": 16764.0,
+        "segment_profit": 3079.0
+      },
+      {
+        "company": "HP Inc.",
+        "fy": 2025,
+        "segment": "Corporate Investments",
+        "revenue": 0.0,
+        "segment_profit": -91.0
+      },
+      {
+        "company": "Lenovo",
+        "fy": 2026,
+        "segment": "Intelligent Devices Group",
+        "revenue": 58935.405,
+        "segment_profit": 4219.9
+      },
+      {
+        "company": "Lenovo",
+        "fy": 2026,
+        "segment": "Infrastructure Solutions Group",
+        "revenue": 19187.742,
+        "segment_profit": 73.367
+      },
+      {
+        "company": "Lenovo",
+        "fy": 2026,
+        "segment": "Solutions and Services Group",
+        "revenue": 10028.274,
+        "segment_profit": 2241.311
+      },
+      {
+        "company": "Dell",
+        "fy": 2026,
+        "segment": "Infrastructure Solutions Group",
+        "revenue": 60826.0,
+        "segment_profit": 7111.0
+      },
+      {
+        "company": "Dell",
+        "fy": 2026,
+        "segment": "Client Solutions Group",
+        "revenue": 50984.0,
+        "segment_profit": 2833.0
+      },
+      {
+        "company": "HP Inc.",
+        "fy": 2026,
+        "segment": "Personal Systems",
+        "revenue": 43982.0,
+        "segment_profit": 1927.0
+      },
+      {
+        "company": "HP Inc.",
+        "fy": 2026,
+        "segment": "Printing",
+        "revenue": 16546.0,
+        "segment_profit": 3078.0
+      },
+      {
+        "company": "HP Inc.",
+        "fy": 2026,
+        "segment": "Corporate Investments",
+        "revenue": 1.0,
+        "segment_profit": -106.0
+      }
+    ]
+  },
+  "snapshot_sha256": "ec3327ce8f63d407e7fb1ff36763f4b21697742972176c47ba2cc1873f55a33a",
+  "status": "Draft",
+  "review_note": null,
+  "reviewed_at": null
+}

@@ -1,0 +1,157 @@
+﻿company,fiscal_year,segment,field,source_id,source_url,source_value_normalized,project_value,result
+Lenovo,2024,,period_end,L25,https://doc.irasia.com/listco/hk/lenovo/annual/2025/res.pdf#page=18,2024-03-31,2024-03-31,PASS
+Lenovo,2024,,currency,L25,https://doc.irasia.com/listco/hk/lenovo/annual/2025/res.pdf#page=18,USD,USD,PASS
+Lenovo,2024,,revenue,L25,https://doc.irasia.com/listco/hk/lenovo/annual/2025/res.pdf#page=18,56863.784,56863.784,PASS
+Lenovo,2024,,cost_of_revenue,L25,https://doc.irasia.com/listco/hk/lenovo/annual/2025/res.pdf#page=18,47060.601,47060.601,PASS
+Lenovo,2024,,gross_profit,L25,https://doc.irasia.com/listco/hk/lenovo/annual/2025/res.pdf#page=18,9803.183,9803.183,PASS
+Lenovo,2024,,operating_profit,L25,https://doc.irasia.com/listco/hk/lenovo/annual/2025/res.pdf#page=18,2005.784,2005.784,PASS
+Lenovo,2024,,net_profit,L25,https://doc.irasia.com/listco/hk/lenovo/annual/2025/res.pdf#page=18,1102.312,1102.312,PASS
+Lenovo,2024,,rd,L25,https://doc.irasia.com/listco/hk/lenovo/annual/2025/res.pdf#page=18,2027.532,2027.532,PASS
+Lenovo,2024,,operating_cash,L25,https://doc.irasia.com/listco/hk/lenovo/annual/2025/res.pdf#page=22,2010.991,2010.991,PASS
+Lenovo,2024,,capital_investment,L25,https://doc.irasia.com/listco/hk/lenovo/annual/2025/res.pdf#page=22,1285.897,1285.897,PASS
+Lenovo,2024,,segment_bridge,L25,https://doc.irasia.com/listco/hk/lenovo/annual/2025/res.pdf#page=25,-4129.905,-4129.905,PASS
+Lenovo,2024,,prior_revenue,L24,https://doc.irasia.com/listco/hk/lenovo/annual/2024/res.pdf#page=18,61946.854,61946.854,PASS
+Lenovo,2025,,period_end,L25,https://doc.irasia.com/listco/hk/lenovo/annual/2025/res.pdf#page=18,2025-03-31,2025-03-31,PASS
+Lenovo,2025,,currency,L25,https://doc.irasia.com/listco/hk/lenovo/annual/2025/res.pdf#page=18,USD,USD,PASS
+Lenovo,2025,,revenue,L25,https://doc.irasia.com/listco/hk/lenovo/annual/2025/res.pdf#page=18,69076.968,69076.968,PASS
+Lenovo,2025,,cost_of_revenue,L25,https://doc.irasia.com/listco/hk/lenovo/annual/2025/res.pdf#page=18,57979.358,57979.358,PASS
+Lenovo,2025,,gross_profit,L25,https://doc.irasia.com/listco/hk/lenovo/annual/2025/res.pdf#page=18,11097.61,11097.610,PASS
+Lenovo,2025,,operating_profit,L25,https://doc.irasia.com/listco/hk/lenovo/annual/2025/res.pdf#page=18,2164.153,2164.153,PASS
+Lenovo,2025,,net_profit,L25,https://doc.irasia.com/listco/hk/lenovo/annual/2025/res.pdf#page=18,1461.952,1461.952,PASS
+Lenovo,2025,,rd,L25,https://doc.irasia.com/listco/hk/lenovo/annual/2025/res.pdf#page=18,2288.204,2288.204,PASS
+Lenovo,2025,,operating_cash,L25,https://doc.irasia.com/listco/hk/lenovo/annual/2025/res.pdf#page=22,1099.822,1099.822,PASS
+Lenovo,2025,,capital_investment,L25,https://doc.irasia.com/listco/hk/lenovo/annual/2025/res.pdf#page=22,1151.152,1151.152,PASS
+Lenovo,2025,,segment_bridge,L25,https://doc.irasia.com/listco/hk/lenovo/annual/2025/res.pdf#page=25,-4437.734,-4437.734,PASS
+Lenovo,2025,,prior_revenue,L25,https://doc.irasia.com/listco/hk/lenovo/annual/2025/res.pdf#page=18,56863.784,56863.784,PASS
+Dell,2024,,period_end,D25,https://www.sec.gov/Archives/edgar/data/1571996/000157199625000034/dell-20250131.htm#ib762dd1709394243afecfaaebb63008b_28,2024-02-02,2024-02-02,PASS
+Dell,2024,,currency,D25,https://www.sec.gov/Archives/edgar/data/1571996/000157199625000034/dell-20250131.htm#ib762dd1709394243afecfaaebb63008b_28,USD,USD,PASS
+Dell,2024,,revenue,D25,https://www.sec.gov/Archives/edgar/data/1571996/000157199625000034/dell-20250131.htm#ib762dd1709394243afecfaaebb63008b_28,88425,88425,PASS
+Dell,2024,,cost_of_revenue,D25,https://www.sec.gov/Archives/edgar/data/1571996/000157199625000034/dell-20250131.htm#ib762dd1709394243afecfaaebb63008b_28,67356,67356,PASS
+Dell,2024,,gross_profit,D25,https://www.sec.gov/Archives/edgar/data/1571996/000157199625000034/dell-20250131.htm#ib762dd1709394243afecfaaebb63008b_28,21069,21069,PASS
+Dell,2024,,operating_profit,D25,https://www.sec.gov/Archives/edgar/data/1571996/000157199625000034/dell-20250131.htm#ib762dd1709394243afecfaaebb63008b_28,5411,5411,PASS
+Dell,2024,,net_profit,D25,https://www.sec.gov/Archives/edgar/data/1571996/000157199625000034/dell-20250131.htm#ib762dd1709394243afecfaaebb63008b_28,3372,3372,PASS
+Dell,2024,,rd,D25,https://www.sec.gov/Archives/edgar/data/1571996/000157199625000034/dell-20250131.htm#ib762dd1709394243afecfaaebb63008b_28,2801,2801,PASS
+Dell,2024,,operating_cash,D25,https://www.sec.gov/Archives/edgar/data/1571996/000157199625000034/dell-20250131.htm#ib762dd1709394243afecfaaebb63008b_37,8676,8676,PASS
+Dell,2024,,capital_investment,D25,https://www.sec.gov/Archives/edgar/data/1571996/000157199625000034/dell-20250131.htm#ib762dd1709394243afecfaaebb63008b_37,2756,2756,PASS
+Dell,2024,,segment_bridge,D25,https://www.sec.gov/Archives/edgar/data/1571996/000157199625000034/dell-20250131.htm#ib762dd1709394243afecfaaebb63008b_112,5624,5624,PASS
+Dell,2024,,prior_revenue,D25,https://www.sec.gov/Archives/edgar/data/1571996/000157199625000034/dell-20250131.htm#ib762dd1709394243afecfaaebb63008b_28,102301,102301,PASS
+Dell,2025,,period_end,D25,https://www.sec.gov/Archives/edgar/data/1571996/000157199625000034/dell-20250131.htm#ib762dd1709394243afecfaaebb63008b_28,2025-01-31,2025-01-31,PASS
+Dell,2025,,currency,D25,https://www.sec.gov/Archives/edgar/data/1571996/000157199625000034/dell-20250131.htm#ib762dd1709394243afecfaaebb63008b_28,USD,USD,PASS
+Dell,2025,,revenue,D25,https://www.sec.gov/Archives/edgar/data/1571996/000157199625000034/dell-20250131.htm#ib762dd1709394243afecfaaebb63008b_28,95567,95567,PASS
+Dell,2025,,cost_of_revenue,D25,https://www.sec.gov/Archives/edgar/data/1571996/000157199625000034/dell-20250131.htm#ib762dd1709394243afecfaaebb63008b_28,74317,74317,PASS
+Dell,2025,,gross_profit,D25,https://www.sec.gov/Archives/edgar/data/1571996/000157199625000034/dell-20250131.htm#ib762dd1709394243afecfaaebb63008b_28,21250,21250,PASS
+Dell,2025,,operating_profit,D25,https://www.sec.gov/Archives/edgar/data/1571996/000157199625000034/dell-20250131.htm#ib762dd1709394243afecfaaebb63008b_28,6237,6237,PASS
+Dell,2025,,net_profit,D25,https://www.sec.gov/Archives/edgar/data/1571996/000157199625000034/dell-20250131.htm#ib762dd1709394243afecfaaebb63008b_28,4576,4576,PASS
+Dell,2025,,rd,D25,https://www.sec.gov/Archives/edgar/data/1571996/000157199625000034/dell-20250131.htm#ib762dd1709394243afecfaaebb63008b_28,3061,3061,PASS
+Dell,2025,,operating_cash,D25,https://www.sec.gov/Archives/edgar/data/1571996/000157199625000034/dell-20250131.htm#ib762dd1709394243afecfaaebb63008b_37,4521,4521,PASS
+Dell,2025,,capital_investment,D25,https://www.sec.gov/Archives/edgar/data/1571996/000157199625000034/dell-20250131.htm#ib762dd1709394243afecfaaebb63008b_37,2652,2652,PASS
+Dell,2025,,segment_bridge,D25,https://www.sec.gov/Archives/edgar/data/1571996/000157199625000034/dell-20250131.htm#ib762dd1709394243afecfaaebb63008b_112,3581,3581,PASS
+Dell,2025,,prior_revenue,D25,https://www.sec.gov/Archives/edgar/data/1571996/000157199625000034/dell-20250131.htm#ib762dd1709394243afecfaaebb63008b_28,88425,88425,PASS
+HP Inc.,2024,,period_end,H25,https://www.sec.gov/Archives/edgar/data/47217/000004721725000071/hpq-20251031.htm#i1c2325f687ff4822b85707611093f93f_94,2024-10-31,2024-10-31,PASS
+HP Inc.,2024,,currency,H25,https://www.sec.gov/Archives/edgar/data/47217/000004721725000071/hpq-20251031.htm#i1c2325f687ff4822b85707611093f93f_94,USD,USD,PASS
+HP Inc.,2024,,revenue,H25,https://www.sec.gov/Archives/edgar/data/47217/000004721725000071/hpq-20251031.htm#i1c2325f687ff4822b85707611093f93f_94,53559,53559,PASS
+HP Inc.,2024,,cost_of_revenue,H25,https://www.sec.gov/Archives/edgar/data/47217/000004721725000071/hpq-20251031.htm#i1c2325f687ff4822b85707611093f93f_94,41741,41741,PASS
+HP Inc.,2024,,gross_profit,H25,https://www.sec.gov/Archives/edgar/data/47217/000004721725000071/hpq-20251031.htm#i1c2325f687ff4822b85707611093f93f_94,11818,11818,PASS
+HP Inc.,2024,,operating_profit,H25,https://www.sec.gov/Archives/edgar/data/47217/000004721725000071/hpq-20251031.htm#i1c2325f687ff4822b85707611093f93f_94,3818,3818,PASS
+HP Inc.,2024,,net_profit,H25,https://www.sec.gov/Archives/edgar/data/47217/000004721725000071/hpq-20251031.htm#i1c2325f687ff4822b85707611093f93f_94,2775,2775,PASS
+HP Inc.,2024,,rd,H25,https://www.sec.gov/Archives/edgar/data/47217/000004721725000071/hpq-20251031.htm#i1c2325f687ff4822b85707611093f93f_94,1640,1640,PASS
+HP Inc.,2024,,operating_cash,H25,https://www.sec.gov/Archives/edgar/data/47217/000004721725000071/hpq-20251031.htm#i1c2325f687ff4822b85707611093f93f_103,3749,3749,PASS
+HP Inc.,2024,,capital_investment,H25,https://www.sec.gov/Archives/edgar/data/47217/000004721725000071/hpq-20251031.htm#i1c2325f687ff4822b85707611093f93f_103,592,592,PASS
+HP Inc.,2024,,segment_bridge,H26,https://www.sec.gov/Archives/edgar/data/47217/000004721726000057/hpq-20261031.htm#i1a17ed26632841f8b12a2e0c746799d6_115,1,1,PASS
+HP Inc.,2024,,prior_revenue,H25,https://www.sec.gov/Archives/edgar/data/47217/000004721725000071/hpq-20251031.htm#i1c2325f687ff4822b85707611093f93f_94,53718,53718,PASS
+HP Inc.,2025,,period_end,H25,https://www.sec.gov/Archives/edgar/data/47217/000004721725000071/hpq-20251031.htm#i1c2325f687ff4822b85707611093f93f_94,2025-10-31,2025-10-31,PASS
+HP Inc.,2025,,currency,H25,https://www.sec.gov/Archives/edgar/data/47217/000004721725000071/hpq-20251031.htm#i1c2325f687ff4822b85707611093f93f_94,USD,USD,PASS
+HP Inc.,2025,,revenue,H25,https://www.sec.gov/Archives/edgar/data/47217/000004721725000071/hpq-20251031.htm#i1c2325f687ff4822b85707611093f93f_94,55295,55295,PASS
+HP Inc.,2025,,cost_of_revenue,H25,https://www.sec.gov/Archives/edgar/data/47217/000004721725000071/hpq-20251031.htm#i1c2325f687ff4822b85707611093f93f_94,43903,43903,PASS
+HP Inc.,2025,,gross_profit,H25,https://www.sec.gov/Archives/edgar/data/47217/000004721725000071/hpq-20251031.htm#i1c2325f687ff4822b85707611093f93f_94,11392,11392,PASS
+HP Inc.,2025,,operating_profit,H25,https://www.sec.gov/Archives/edgar/data/47217/000004721725000071/hpq-20251031.htm#i1c2325f687ff4822b85707611093f93f_94,3174,3174,PASS
+HP Inc.,2025,,net_profit,H25,https://www.sec.gov/Archives/edgar/data/47217/000004721725000071/hpq-20251031.htm#i1c2325f687ff4822b85707611093f93f_94,2529,2529,PASS
+HP Inc.,2025,,rd,H25,https://www.sec.gov/Archives/edgar/data/47217/000004721725000071/hpq-20251031.htm#i1c2325f687ff4822b85707611093f93f_94,1602,1602,PASS
+HP Inc.,2025,,operating_cash,H25,https://www.sec.gov/Archives/edgar/data/47217/000004721725000071/hpq-20251031.htm#i1c2325f687ff4822b85707611093f93f_103,3697,3697,PASS
+HP Inc.,2025,,capital_investment,H25,https://www.sec.gov/Archives/edgar/data/47217/000004721725000071/hpq-20251031.htm#i1c2325f687ff4822b85707611093f93f_103,897,897,PASS
+HP Inc.,2025,,segment_bridge,H26,https://www.sec.gov/Archives/edgar/data/47217/000004721726000057/hpq-20261031.htm#i1a17ed26632841f8b12a2e0c746799d6_115,-1,-1,PASS
+HP Inc.,2025,,prior_revenue,H25,https://www.sec.gov/Archives/edgar/data/47217/000004721725000071/hpq-20251031.htm#i1c2325f687ff4822b85707611093f93f_94,53559,53559,PASS
+Lenovo,2026,,period_end,L26,https://doc.irasia.com/listco/hk/lenovo/annual/2026/res.pdf#page=18,2026-03-31,2026-03-31,PASS
+Lenovo,2026,,currency,L26,https://doc.irasia.com/listco/hk/lenovo/annual/2026/res.pdf#page=18,USD,USD,PASS
+Lenovo,2026,,revenue,L26,https://doc.irasia.com/listco/hk/lenovo/annual/2026/res.pdf#page=18,83074.555,83074.555,PASS
+Lenovo,2026,,cost_of_revenue,L26,https://doc.irasia.com/listco/hk/lenovo/annual/2026/res.pdf#page=18,70265.133,70265.133,PASS
+Lenovo,2026,,gross_profit,L26,https://doc.irasia.com/listco/hk/lenovo/annual/2026/res.pdf#page=18,12809.422,12809.422,PASS
+Lenovo,2026,,operating_profit,L26,https://doc.irasia.com/listco/hk/lenovo/annual/2026/res.pdf#page=18,3261.743,3261.743,PASS
+Lenovo,2026,,net_profit,L26,https://doc.irasia.com/listco/hk/lenovo/annual/2026/res.pdf#page=18,2159.913,2159.913,PASS
+Lenovo,2026,,rd,L26,https://doc.irasia.com/listco/hk/lenovo/annual/2026/res.pdf#page=18,2490.403,2490.403,PASS
+Lenovo,2026,,operating_cash,L26,https://doc.irasia.com/listco/hk/lenovo/annual/2026/res.pdf#page=22,4023.705,4023.705,PASS
+Lenovo,2026,,capital_investment,L26,https://doc.irasia.com/listco/hk/lenovo/annual/2026/res.pdf#page=22,1858.974,1858.974,PASS
+Lenovo,2026,,segment_bridge,L26,https://doc.irasia.com/listco/hk/lenovo/annual/2026/res.pdf#page=25,-5076.866,-5076.866,PASS
+Lenovo,2026,,prior_revenue,L26,https://doc.irasia.com/listco/hk/lenovo/annual/2026/res.pdf#page=18,69076.968,69076.968,PASS
+Dell,2026,,period_end,D26,https://www.sec.gov/Archives/edgar/data/1571996/000157199626000008/dell-20260130.htm#ieecfa9cdffdd430cb1da4c02ab2461d3_31,2026-01-30,2026-01-30,PASS
+Dell,2026,,currency,D26,https://www.sec.gov/Archives/edgar/data/1571996/000157199626000008/dell-20260130.htm#ieecfa9cdffdd430cb1da4c02ab2461d3_31,USD,USD,PASS
+Dell,2026,,revenue,D26,https://www.sec.gov/Archives/edgar/data/1571996/000157199626000008/dell-20260130.htm#ieecfa9cdffdd430cb1da4c02ab2461d3_31,113538,113538,PASS
+Dell,2026,,cost_of_revenue,D26,https://www.sec.gov/Archives/edgar/data/1571996/000157199626000008/dell-20260130.htm#ieecfa9cdffdd430cb1da4c02ab2461d3_31,90831,90831,PASS
+Dell,2026,,gross_profit,D26,https://www.sec.gov/Archives/edgar/data/1571996/000157199626000008/dell-20260130.htm#ieecfa9cdffdd430cb1da4c02ab2461d3_31,22707,22707,PASS
+Dell,2026,,operating_profit,D26,https://www.sec.gov/Archives/edgar/data/1571996/000157199626000008/dell-20260130.htm#ieecfa9cdffdd430cb1da4c02ab2461d3_31,8149,8149,PASS
+Dell,2026,,net_profit,D26,https://www.sec.gov/Archives/edgar/data/1571996/000157199626000008/dell-20260130.htm#ieecfa9cdffdd430cb1da4c02ab2461d3_31,5936,5936,PASS
+Dell,2026,,rd,D26,https://www.sec.gov/Archives/edgar/data/1571996/000157199626000008/dell-20260130.htm#ieecfa9cdffdd430cb1da4c02ab2461d3_31,3142,3142,PASS
+Dell,2026,,operating_cash,D26,https://www.sec.gov/Archives/edgar/data/1571996/000157199626000008/dell-20260130.htm#ieecfa9cdffdd430cb1da4c02ab2461d3_40,11185,11185,PASS
+Dell,2026,,capital_investment,D26,https://www.sec.gov/Archives/edgar/data/1571996/000157199626000008/dell-20260130.htm#ieecfa9cdffdd430cb1da4c02ab2461d3_40,2633,2633,PASS
+Dell,2026,,segment_bridge,D26,https://www.sec.gov/Archives/edgar/data/1571996/000157199626000008/dell-20260130.htm#ieecfa9cdffdd430cb1da4c02ab2461d3_103,1728,1728,PASS
+Dell,2026,,prior_revenue,D26,https://www.sec.gov/Archives/edgar/data/1571996/000157199626000008/dell-20260130.htm#ieecfa9cdffdd430cb1da4c02ab2461d3_31,95567,95567,PASS
+HP Inc.,2026,,period_end,H26,https://www.sec.gov/Archives/edgar/data/47217/000004721726000057/hpq-20261031.htm#i1a17ed26632841f8b12a2e0c746799d6_94,2026-10-31,2026-10-31,PASS
+HP Inc.,2026,,currency,H26,https://www.sec.gov/Archives/edgar/data/47217/000004721726000057/hpq-20261031.htm#i1a17ed26632841f8b12a2e0c746799d6_94,USD,USD,PASS
+HP Inc.,2026,,revenue,H26,https://www.sec.gov/Archives/edgar/data/47217/000004721726000057/hpq-20261031.htm#i1a17ed26632841f8b12a2e0c746799d6_94,60527,60527,PASS
+HP Inc.,2026,,cost_of_revenue,H26,https://www.sec.gov/Archives/edgar/data/47217/000004721726000057/hpq-20261031.htm#i1a17ed26632841f8b12a2e0c746799d6_94,48931,48931,PASS
+HP Inc.,2026,,gross_profit,H26,https://www.sec.gov/Archives/edgar/data/47217/000004721726000057/hpq-20261031.htm#i1a17ed26632841f8b12a2e0c746799d6_94,11596,11596,PASS
+HP Inc.,2026,,operating_profit,H26,https://www.sec.gov/Archives/edgar/data/47217/000004721726000057/hpq-20261031.htm#i1a17ed26632841f8b12a2e0c746799d6_94,3107,3107,PASS
+HP Inc.,2026,,net_profit,H26,https://www.sec.gov/Archives/edgar/data/47217/000004721726000057/hpq-20261031.htm#i1a17ed26632841f8b12a2e0c746799d6_94,2425,2425,PASS
+HP Inc.,2026,,rd,H26,https://www.sec.gov/Archives/edgar/data/47217/000004721726000057/hpq-20261031.htm#i1a17ed26632841f8b12a2e0c746799d6_94,1597,1597,PASS
+HP Inc.,2026,,operating_cash,H26,https://www.sec.gov/Archives/edgar/data/47217/000004721726000057/hpq-20261031.htm#i1a17ed26632841f8b12a2e0c746799d6_103,3976,3976,PASS
+HP Inc.,2026,,capital_investment,H26,https://www.sec.gov/Archives/edgar/data/47217/000004721726000057/hpq-20261031.htm#i1a17ed26632841f8b12a2e0c746799d6_103,791,791,PASS
+HP Inc.,2026,,segment_bridge,H26,https://www.sec.gov/Archives/edgar/data/47217/000004721726000057/hpq-20261031.htm#i1a17ed26632841f8b12a2e0c746799d6_115,-2,-2,PASS
+HP Inc.,2026,,prior_revenue,H26,https://www.sec.gov/Archives/edgar/data/47217/000004721726000057/hpq-20261031.htm#i1a17ed26632841f8b12a2e0c746799d6_94,55295,55295,PASS
+Lenovo,2024,Intelligent Devices Group,revenue,L25,https://doc.irasia.com/listco/hk/lenovo/annual/2025/res.pdf#page=25,44599.45,44599.450,PASS
+Lenovo,2024,Intelligent Devices Group,segment_profit,L25,https://doc.irasia.com/listco/hk/lenovo/annual/2025/res.pdf#page=25,3180.761,3180.761,PASS
+Lenovo,2024,Infrastructure Solutions Group,revenue,L25,https://doc.irasia.com/listco/hk/lenovo/annual/2025/res.pdf#page=25,8921.929,8921.929,PASS
+Lenovo,2024,Infrastructure Solutions Group,segment_profit,L25,https://doc.irasia.com/listco/hk/lenovo/annual/2025/res.pdf#page=25,-248.26,-248.260,PASS
+Lenovo,2024,Solutions and Services Group,revenue,L25,https://doc.irasia.com/listco/hk/lenovo/annual/2025/res.pdf#page=25,7472.31,7472.310,PASS
+Lenovo,2024,Solutions and Services Group,segment_profit,L25,https://doc.irasia.com/listco/hk/lenovo/annual/2025/res.pdf#page=25,1545.465,1545.465,PASS
+Lenovo,2025,Intelligent Devices Group,revenue,L25,https://doc.irasia.com/listco/hk/lenovo/annual/2025/res.pdf#page=25,50534.35,50534.350,PASS
+Lenovo,2025,Intelligent Devices Group,segment_profit,L25,https://doc.irasia.com/listco/hk/lenovo/annual/2025/res.pdf#page=25,3622.559,3622.559,PASS
+Lenovo,2025,Infrastructure Solutions Group,revenue,L25,https://doc.irasia.com/listco/hk/lenovo/annual/2025/res.pdf#page=25,14523.268,14523.268,PASS
+Lenovo,2025,Infrastructure Solutions Group,segment_profit,L25,https://doc.irasia.com/listco/hk/lenovo/annual/2025/res.pdf#page=25,-68.501,-68.501,PASS
+Lenovo,2025,Solutions and Services Group,revenue,L25,https://doc.irasia.com/listco/hk/lenovo/annual/2025/res.pdf#page=25,8457.084,8457.084,PASS
+Lenovo,2025,Solutions and Services Group,segment_profit,L25,https://doc.irasia.com/listco/hk/lenovo/annual/2025/res.pdf#page=25,1784.832,1784.832,PASS
+Dell,2024,Infrastructure Solutions Group,revenue,D25,https://www.sec.gov/Archives/edgar/data/1571996/000157199625000034/dell-20250131.htm#ib762dd1709394243afecfaaebb63008b_112,33885,33885,PASS
+Dell,2024,Infrastructure Solutions Group,segment_profit,D25,https://www.sec.gov/Archives/edgar/data/1571996/000157199625000034/dell-20250131.htm#ib762dd1709394243afecfaaebb63008b_112,4286,4286,PASS
+Dell,2024,Client Solutions Group,revenue,D25,https://www.sec.gov/Archives/edgar/data/1571996/000157199625000034/dell-20250131.htm#ib762dd1709394243afecfaaebb63008b_112,48916,48916,PASS
+Dell,2024,Client Solutions Group,segment_profit,D25,https://www.sec.gov/Archives/edgar/data/1571996/000157199625000034/dell-20250131.htm#ib762dd1709394243afecfaaebb63008b_112,3712,3712,PASS
+Dell,2025,Infrastructure Solutions Group,revenue,D25,https://www.sec.gov/Archives/edgar/data/1571996/000157199625000034/dell-20250131.htm#ib762dd1709394243afecfaaebb63008b_112,43593,43593,PASS
+Dell,2025,Infrastructure Solutions Group,segment_profit,D25,https://www.sec.gov/Archives/edgar/data/1571996/000157199625000034/dell-20250131.htm#ib762dd1709394243afecfaaebb63008b_112,5579,5579,PASS
+Dell,2025,Client Solutions Group,revenue,D25,https://www.sec.gov/Archives/edgar/data/1571996/000157199625000034/dell-20250131.htm#ib762dd1709394243afecfaaebb63008b_112,48393,48393,PASS
+Dell,2025,Client Solutions Group,segment_profit,D25,https://www.sec.gov/Archives/edgar/data/1571996/000157199625000034/dell-20250131.htm#ib762dd1709394243afecfaaebb63008b_112,2972,2972,PASS
+HP Inc.,2024,Personal Systems,revenue,H26,https://www.sec.gov/Archives/edgar/data/47217/000004721726000057/hpq-20261031.htm#i1a17ed26632841f8b12a2e0c746799d6_115,36195,36195,PASS
+HP Inc.,2024,Personal Systems,segment_profit,H26,https://www.sec.gov/Archives/edgar/data/47217/000004721726000057/hpq-20261031.htm#i1a17ed26632841f8b12a2e0c746799d6_115,2253,2253,PASS
+HP Inc.,2024,Printing,revenue,H26,https://www.sec.gov/Archives/edgar/data/47217/000004721726000057/hpq-20261031.htm#i1a17ed26632841f8b12a2e0c746799d6_115,17356,17356,PASS
+HP Inc.,2024,Printing,segment_profit,H26,https://www.sec.gov/Archives/edgar/data/47217/000004721726000057/hpq-20261031.htm#i1a17ed26632841f8b12a2e0c746799d6_115,3234,3234,PASS
+HP Inc.,2024,Corporate Investments,revenue,H26,https://www.sec.gov/Archives/edgar/data/47217/000004721726000057/hpq-20261031.htm#i1a17ed26632841f8b12a2e0c746799d6_115,7,7,PASS
+HP Inc.,2024,Corporate Investments,segment_profit,H26,https://www.sec.gov/Archives/edgar/data/47217/000004721726000057/hpq-20261031.htm#i1a17ed26632841f8b12a2e0c746799d6_115,-76,-76,PASS
+HP Inc.,2025,Personal Systems,revenue,H26,https://www.sec.gov/Archives/edgar/data/47217/000004721726000057/hpq-20261031.htm#i1a17ed26632841f8b12a2e0c746799d6_115,38532,38532,PASS
+HP Inc.,2025,Personal Systems,segment_profit,H26,https://www.sec.gov/Archives/edgar/data/47217/000004721726000057/hpq-20261031.htm#i1a17ed26632841f8b12a2e0c746799d6_115,2054,2054,PASS
+HP Inc.,2025,Printing,revenue,H26,https://www.sec.gov/Archives/edgar/data/47217/000004721726000057/hpq-20261031.htm#i1a17ed26632841f8b12a2e0c746799d6_115,16764,16764,PASS
+HP Inc.,2025,Printing,segment_profit,H26,https://www.sec.gov/Archives/edgar/data/47217/000004721726000057/hpq-20261031.htm#i1a17ed26632841f8b12a2e0c746799d6_115,3079,3079,PASS
+HP Inc.,2025,Corporate Investments,revenue,H26,https://www.sec.gov/Archives/edgar/data/47217/000004721726000057/hpq-20261031.htm#i1a17ed26632841f8b12a2e0c746799d6_115,0,0,PASS
+HP Inc.,2025,Corporate Investments,segment_profit,H26,https://www.sec.gov/Archives/edgar/data/47217/000004721726000057/hpq-20261031.htm#i1a17ed26632841f8b12a2e0c746799d6_115,-91,-91,PASS
+Lenovo,2026,Intelligent Devices Group,revenue,L26,https://doc.irasia.com/listco/hk/lenovo/annual/2026/res.pdf#page=25,58935.405,58935.405,PASS
+Lenovo,2026,Intelligent Devices Group,segment_profit,L26,https://doc.irasia.com/listco/hk/lenovo/annual/2026/res.pdf#page=25,4219.9,4219.900,PASS
+Lenovo,2026,Infrastructure Solutions Group,revenue,L26,https://doc.irasia.com/listco/hk/lenovo/annual/2026/res.pdf#page=25,19187.742,19187.742,PASS
+Lenovo,2026,Infrastructure Solutions Group,segment_profit,L26,https://doc.irasia.com/listco/hk/lenovo/annual/2026/res.pdf#page=25,73.367,73.367,PASS
+Lenovo,2026,Solutions and Services Group,revenue,L26,https://doc.irasia.com/listco/hk/lenovo/annual/2026/res.pdf#page=25,10028.274,10028.274,PASS
+Lenovo,2026,Solutions and Services Group,segment_profit,L26,https://doc.irasia.com/listco/hk/lenovo/annual/2026/res.pdf#page=25,2241.311,2241.311,PASS
+Dell,2026,Infrastructure Solutions Group,revenue,D26,https://www.sec.gov/Archives/edgar/data/1571996/000157199626000008/dell-20260130.htm#ieecfa9cdffdd430cb1da4c02ab2461d3_103,60826,60826,PASS
+Dell,2026,Infrastructure Solutions Group,segment_profit,D26,https://www.sec.gov/Archives/edgar/data/1571996/000157199626000008/dell-20260130.htm#ieecfa9cdffdd430cb1da4c02ab2461d3_103,7111,7111,PASS
+Dell,2026,Client Solutions Group,revenue,D26,https://www.sec.gov/Archives/edgar/data/1571996/000157199626000008/dell-20260130.htm#ieecfa9cdffdd430cb1da4c02ab2461d3_103,50984,50984,PASS
+Dell,2026,Client Solutions Group,segment_profit,D26,https://www.sec.gov/Archives/edgar/data/1571996/000157199626000008/dell-20260130.htm#ieecfa9cdffdd430cb1da4c02ab2461d3_103,2833,2833,PASS
+HP Inc.,2026,Personal Systems,revenue,H26,https://www.sec.gov/Archives/edgar/data/47217/000004721726000057/hpq-20261031.htm#i1a17ed26632841f8b12a2e0c746799d6_115,43982,43982,PASS
+HP Inc.,2026,Personal Systems,segment_profit,H26,https://www.sec.gov/Archives/edgar/data/47217/000004721726000057/hpq-20261031.htm#i1a17ed26632841f8b12a2e0c746799d6_115,1927,1927,PASS
+HP Inc.,2026,Printing,revenue,H26,https://www.sec.gov/Archives/edgar/data/47217/000004721726000057/hpq-20261031.htm#i1a17ed26632841f8b12a2e0c746799d6_115,16546,16546,PASS
+HP Inc.,2026,Printing,segment_profit,H26,https://www.sec.gov/Archives/edgar/data/47217/000004721726000057/hpq-20261031.htm#i1a17ed26632841f8b12a2e0c746799d6_115,3078,3078,PASS
+HP Inc.,2026,Corporate Investments,revenue,H26,https://www.sec.gov/Archives/edgar/data/47217/000004721726000057/hpq-20261031.htm#i1a17ed26632841f8b12a2e0c746799d6_115,1,1,PASS
+HP Inc.,2026,Corporate Investments,segment_profit,H26,https://www.sec.gov/Archives/edgar/data/47217/000004721726000057/hpq-20261031.htm#i1a17ed26632841f8b12a2e0c746799d6_115,-106,-106,PASS

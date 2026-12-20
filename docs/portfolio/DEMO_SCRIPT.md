@@ -1,0 +1,12 @@
+# TechScope AI | 2–3 minute English demo
+
+**Before recording:** Open v1.0.0 and select all three issuers, FY2026 and Revenue Growth. Have the Lenovo PDF and PPTX available locally. For the Dell segment, start Qwen in advance or open the labeled saved run. Use a clean test database so private history cannot appear on screen.
+
+| Time | Action | Narration |
+| --- | --- | --- |
+| 0:00–0:20 | Show the FY2026 Dashboard. | “TechScope AI helps a strategy analyst move from a competitive signal to a recommendation they can defend. The question here is whether Lenovo’s stronger reported growth was accompanied by comparable profitability.” |
+| 0:20–0:45 | Hover the peer growth bars, switch to Operating Margin, then open a source link or formula. | “Lenovo grew 20.26 percent, faster than Dell and HP in this sample, while its operating margin was 3.93 percent. Each number is traceable to published filings. The companies end their fiscal years on different dates, so the chart is a reported-year benchmark.” |
+| 0:45–1:15 | Open Competitive Benchmarking, then the Lenovo report contribution page. | “IDG added 8.40 billion dollars in revenue. Infrastructure grew 32 percent, but its segment margin was below half a percent. I would follow up on server pipeline conversion, working capital and service attachment. The available data does not isolate the profitability of AI servers or establish why the peer margins differ.” |
+| 1:15–1:48 | In AI Research, show the Dell saved example or run the prompt with Dell selected. Open the cited 10-K item and show the review control. | “Here is the evidence workflow for Dell. Qwen summarizes disclosed drivers. Python calculates the numbers. The review record preserves the cited evidence and my ability to confirm or reject the inference.” For a saved run add: “This is a previously generated and reviewed example.” |
+| 1:48–2:20 | Open Executive Reporting, show preview and download PDF/PPTX. In PowerPoint show Edit Data. | “One report snapshot powers both exports. The deck keeps editable charts and worksheets, including the negative 8.21 percent Lenovo growth point in FY2024. I can defend the numbers from the filing and hand the deck to another analyst to edit.” |
+| 2:20–2:36 | Close on conclusion or the Sources tab. | “I defined the analysis and acceptance criteria, validated the Windows workflow and reviewed the evidence and exports. I used AI coding assistance to implement and test the system.” |

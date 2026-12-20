@@ -1,0 +1,25 @@
+company,fy,segment,revenue,segment_profit
+Lenovo,2024,Intelligent Devices Group,44599.450,3180.761
+Lenovo,2024,Infrastructure Solutions Group,8921.929,-248.260
+Lenovo,2024,Solutions and Services Group,7472.310,1545.465
+Lenovo,2025,Intelligent Devices Group,50534.350,3622.559
+Lenovo,2025,Infrastructure Solutions Group,14523.268,-68.501
+Lenovo,2025,Solutions and Services Group,8457.084,1784.832
+Dell,2024,Infrastructure Solutions Group,33885,4286
+Dell,2024,Client Solutions Group,48916,3712
+Dell,2025,Infrastructure Solutions Group,43593,5579
+Dell,2025,Client Solutions Group,48393,2972
+HP Inc.,2024,Personal Systems,36195,2253
+HP Inc.,2024,Printing,17356,3234
+HP Inc.,2024,Corporate Investments,7,-76
+HP Inc.,2025,Personal Systems,38532,2054
+HP Inc.,2025,Printing,16764,3079
+HP Inc.,2025,Corporate Investments,0,-91
+Lenovo,2026,Intelligent Devices Group,58935.405,4219.900
+Lenovo,2026,Infrastructure Solutions Group,19187.742,73.367
+Lenovo,2026,Solutions and Services Group,10028.274,2241.311
+Dell,2026,Infrastructure Solutions Group,60826,7111
+Dell,2026,Client Solutions Group,50984,2833
+HP Inc.,2026,Personal Systems,43982,1927
+HP Inc.,2026,Printing,16546,3078
+HP Inc.,2026,Corporate Investments,1,-106

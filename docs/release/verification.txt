@@ -1,0 +1,20 @@
+TechScope AI v1.0.0 — release verification
+Environment: Linux, Python 3.12, Chromium, LibreOffice, and loopback llama.cpp / Qwen2.5-1.5B.
+
+Finance: 156 recorded source-field ties confirmed against current inputs; 9 group rows x 5 independently recomputed metrics; 9 segment reconciliations.
+Source refresh: 3 original official filings fetched, 16 bounded excerpts, byte-for-byte match to committed evidence.
+Dependencies: pip check passed. Windows launchers, local service coordinator, requirements and financial CSVs match v0.4.0.
+
+Unit tests: 34 passed, including LibreOffice signed-native label, validation, report review, local tooling and ASGI response order.
+540 configurations generated and opened as both PDF and PPTX.
+Editable native chart, table and text write/reopen passed.
+Lenovo: 16 PDF pages and 16 PPTX slides inspected; FY2024 label -8.21 below zero; HP NM shown; three native charts and embedded XLSX workbooks.
+
+Browser PASS: original Dashboard tabs, all filter options, hover, sources, quality states and research brief downloads.
+Browser PASS: live local Qwen, citations, reviewer decision, evidence replay, unsupported query, rule analysis and JSON export.
+Browser PASS: executive reports, Draft/Confirmed/Rejected transitions, section preview, real model inference and downloads.
+Browser PASS: live rules and labeled historical model example in demo mode, separate visitor histories and report downloads.
+Static ZIP preview: extracted assets served locally; all links resolve and no horizontal overflow at 390px. Cloud Chromium blocks file URL navigation by policy, so static rendering used local HTTP.
+
+Current publishable snapshot screened for credential signatures, private paths and candidate identity. Distribution manifests exclude caches, weights, private databases, raw filings and local environments.
+Windows v0.4.0 validation and external AI review were reported by project owner. v1.0.0 Windows upgrade, external hosting, and mainland access await owner validation.

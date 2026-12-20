@@ -1,0 +1,104 @@
+{
+  "id": "1f2f4e40d2de4ec68a7e86e812b786b5",
+  "created_at": "2026-12-20T15:13:41+00:00",
+  "parent_id": null,
+  "question": "What drove Dell’s FY2026 revenue growth?",
+  "companies": [
+    "Lenovo",
+    "Dell",
+    "HP Inc."
+  ],
+  "fy": 2026,
+  "mode": "local",
+  "model": "qwen2.5-1.5b-instruct",
+  "prompt_version": "techscope-evidence-3",
+  "model_settings": {
+    "temperature": 0,
+    "seed": 42,
+    "max_tokens": 240
+  },
+  "evidence_sha256": "151c83cdf73513fddf3c583f8b42b23ad677c4ac14dd4089d359a65b047f8a9c",
+  "evidence": [
+    {
+      "id": "D26-ISG",
+      "company": "Dell",
+      "fy": 2026,
+      "topic": "driver",
+      "kind": "Management disclosure",
+      "text": "The increase in ISG net revenue was primarily driven by growth in our AI-optimized servers offerings and, to a lesser extent, our traditional servers and networking offerings.",
+      "references": [
+        {
+          "title": "Dell FY2026 Form 10-K",
+          "locator": "Item 7, Results of Operations",
+          "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000008/dell-20260130.htm#ieecfa9cdffdd430cb1da4c02ab2461d3_139",
+          "document_sha256": "5b23209fdb31b9906a6d8ee7bb5b656598207ce09415cb50784d4326e7dc7417",
+          "published": "2026-03-16",
+          "claim_type": "issuer commentary",
+          "update_status": "verified filing snapshot"
+        }
+      ]
+    },
+    {
+      "id": "D26-CSG",
+      "company": "Dell",
+      "fy": 2026,
+      "topic": "driver",
+      "kind": "Management disclosure",
+      "text": "The increase in CSG net revenue was attributable to an increase in sales of our commercial offerings.",
+      "references": [
+        {
+          "title": "Dell FY2026 Form 10-K",
+          "locator": "Item 7, Results of Operations",
+          "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000008/dell-20260130.htm#ieecfa9cdffdd430cb1da4c02ab2461d3_139",
+          "document_sha256": "5b23209fdb31b9906a6d8ee7bb5b656598207ce09415cb50784d4326e7dc7417",
+          "published": "2026-03-16",
+          "claim_type": "issuer commentary",
+          "update_status": "verified filing snapshot"
+        }
+      ]
+    },
+    {
+      "id": "Dell-2026-revenue",
+      "company": "Dell",
+      "fy": 2026,
+      "topic": "finance",
+      "kind": "Disclosed figure",
+      "text": "Revenue: USD 113.54 bn (fiscal year ended 2026-01-30). Consolidated as-reported revenue.",
+      "references": [
+        {
+          "title": "Dell FY2026 Form 10-K",
+          "locator": "income",
+          "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000008/dell-20260130.htm#ieecfa9cdffdd430cb1da4c02ab2461d3_31"
+        }
+      ]
+    },
+    {
+      "id": "Dell-2026-revenue_growth",
+      "company": "Dell",
+      "fy": 2026,
+      "topic": "finance",
+      "kind": "Calculation",
+      "text": "Revenue growth: +18.80% (fiscal year ended 2026-01-30). (Revenue ÷ prior-year revenue − 1) × 100. As reported, including any fiscal week or FX effects.",
+      "references": [
+        {
+          "title": "Dell FY2026 Form 10-K",
+          "locator": "income",
+          "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000008/dell-20260130.htm#ieecfa9cdffdd430cb1da4c02ab2461d3_31"
+        }
+      ]
+    }
+  ],
+  "caveat": "",
+  "citations": [
+    "D26-ISG",
+    "D26-CSG",
+    "Dell-2026-revenue",
+    "Dell-2026-revenue_growth"
+  ],
+  "takeaway": "Dell's revenue growth was driven by increased sales of AI-optimized servers and commercial offerings.",
+  "issues": [],
+  "elapsed_seconds": 11.552,
+  "status": "Confirmed",
+  "review_note": "Checked Dell Form 10-K Item 7 and consolidated revenue.",
+  "reviewed_at": "2026-12-20T15:13:54+00:00"
+}

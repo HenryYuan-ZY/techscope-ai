@@ -1,0 +1,16 @@
+task,run,system_seconds,review_seconds,manual_seconds,quality,criterion
+Financial preparation and validation,1,0.016604,,,PASS,9 financial rows; all source/data checks pass
+Competitive benchmarking,1,0.001981,,,PASS,Both issuers have sourced margin cards
+Revenue and margin drivers,1,0.006056,,,PASS,Lenovo revenue bridge ties and operating margin trails Dell
+Management PDF production,1,0.062341,,,PASS,Sourced report has at least 8 pages
+Editable management PPTX export,1,0.123893,,,PASS,Valid package with three embedded chart workbooks
+Financial preparation and validation,2,0.012275,,,PASS,9 financial rows; all source/data checks pass
+Competitive benchmarking,2,0.000804,,,PASS,Both issuers have sourced margin cards
+Revenue and margin drivers,2,0.005106,,,PASS,Lenovo revenue bridge ties and operating margin trails Dell
+Management PDF production,2,0.061477,,,PASS,Sourced report has at least 8 pages
+Editable management PPTX export,2,0.129946,,,PASS,Valid package with three embedded chart workbooks
+Financial preparation and validation,3,0.015899,,,PASS,9 financial rows; all source/data checks pass
+Competitive benchmarking,3,0.000724,,,PASS,Both issuers have sourced margin cards
+Revenue and margin drivers,3,0.005529,,,PASS,Lenovo revenue bridge ties and operating margin trails Dell
+Management PDF production,3,0.061607,,,PASS,Sourced report has at least 8 pages
+Editable management PPTX export,3,0.115580,,,PASS,Valid package with three embedded chart workbooks

@@ -1,0 +1,158 @@
+{
+  "id": "cbab1266579c4d268ecb0b37db21ca52",
+  "created_at": "2026-12-20T14:46:16+00:00",
+  "parent_id": null,
+  "question": "Compare revenue and operating margin for Lenovo, Dell and HP from FY2024 to FY2026.",
+  "companies": [
+    "Lenovo",
+    "Dell",
+    "HP Inc."
+  ],
+  "fy": 2026,
+  "mode": "local",
+  "model": "qwen2.5-1.5b-instruct",
+  "prompt_version": "techscope-evidence-3",
+  "model_settings": {
+    "temperature": 0,
+    "seed": 42,
+    "max_tokens": 240
+  },
+  "evidence_sha256": "568cfcbea1ba80c6f2c8f0c70c5f057e685574f31c5b8b991c51d686f4794841",
+  "evidence": [
+    {
+      "id": "trend-Lenovo-revenue",
+      "company": "Lenovo",
+      "fy": 2026,
+      "topic": "finance",
+      "kind": "Fiscal series",
+      "text": "Revenue (USD bn) | FY2024 (2024-03-31) 56.86 bn · FY2025 (2025-03-31) 69.08 bn · FY2026 (2026-03-31) 83.07 bn",
+      "references": [
+        {
+          "title": "Lenovo FY2024/25 Annual Results Announcement",
+          "locator": "income",
+          "url": "https://doc.irasia.com/listco/hk/lenovo/annual/2025/res.pdf#page=18"
+        },
+        {
+          "title": "Lenovo FY2025/26 Annual Results Announcement",
+          "locator": "income",
+          "url": "https://doc.irasia.com/listco/hk/lenovo/annual/2026/res.pdf#page=18"
+        }
+      ]
+    },
+    {
+      "id": "trend-Lenovo-operating_margin",
+      "company": "Lenovo",
+      "fy": 2026,
+      "topic": "finance",
+      "kind": "Fiscal series",
+      "text": "Operating margin (%) | FY2024 (2024-03-31) 3.53% · FY2025 (2025-03-31) 3.13% · FY2026 (2026-03-31) 3.93%",
+      "references": [
+        {
+          "title": "Lenovo FY2024/25 Annual Results Announcement",
+          "locator": "income",
+          "url": "https://doc.irasia.com/listco/hk/lenovo/annual/2025/res.pdf#page=18"
+        },
+        {
+          "title": "Lenovo FY2025/26 Annual Results Announcement",
+          "locator": "income",
+          "url": "https://doc.irasia.com/listco/hk/lenovo/annual/2026/res.pdf#page=18"
+        }
+      ]
+    },
+    {
+      "id": "trend-Dell-revenue",
+      "company": "Dell",
+      "fy": 2026,
+      "topic": "finance",
+      "kind": "Fiscal series",
+      "text": "Revenue (USD bn) | FY2024 (2024-02-02) 88.42 bn · FY2025 (2025-01-31) 95.57 bn · FY2026 (2026-01-30) 113.54 bn",
+      "references": [
+        {
+          "title": "Dell FY2025 Form 10-K",
+          "locator": "income",
+          "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199625000034/dell-20250131.htm#ib762dd1709394243afecfaaebb63008b_28"
+        },
+        {
+          "title": "Dell FY2026 Form 10-K",
+          "locator": "income",
+          "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000008/dell-20260130.htm#ieecfa9cdffdd430cb1da4c02ab2461d3_31"
+        }
+      ]
+    },
+    {
+      "id": "trend-Dell-operating_margin",
+      "company": "Dell",
+      "fy": 2026,
+      "topic": "finance",
+      "kind": "Fiscal series",
+      "text": "Operating margin (%) | FY2024 (2024-02-02) 6.12% · FY2025 (2025-01-31) 6.53% · FY2026 (2026-01-30) 7.18%",
+      "references": [
+        {
+          "title": "Dell FY2025 Form 10-K",
+          "locator": "income",
+          "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199625000034/dell-20250131.htm#ib762dd1709394243afecfaaebb63008b_28"
+        },
+        {
+          "title": "Dell FY2026 Form 10-K",
+          "locator": "income",
+          "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000008/dell-20260130.htm#ieecfa9cdffdd430cb1da4c02ab2461d3_31"
+        }
+      ]
+    },
+    {
+      "id": "trend-HP Inc.-revenue",
+      "company": "HP Inc.",
+      "fy": 2026,
+      "topic": "finance",
+      "kind": "Fiscal series",
+      "text": "Revenue (USD bn) | FY2024 (2024-10-31) 53.56 bn · FY2025 (2025-10-31) 55.30 bn · FY2026 (2026-10-31) 60.53 bn",
+      "references": [
+        {
+          "title": "HP Inc. FY2025 Form 10-K",
+          "locator": "income",
+          "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721725000071/hpq-20251031.htm#i1c2325f687ff4822b85707611093f93f_94"
+        },
+        {
+          "title": "HP Inc. FY2026 Form 10-K",
+          "locator": "income",
+          "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721726000057/hpq-20261031.htm#i1a17ed26632841f8b12a2e0c746799d6_94"
+        }
+      ]
+    },
+    {
+      "id": "trend-HP Inc.-operating_margin",
+      "company": "HP Inc.",
+      "fy": 2026,
+      "topic": "finance",
+      "kind": "Fiscal series",
+      "text": "Operating margin (%) | FY2024 (2024-10-31) 7.13% · FY2025 (2025-10-31) 5.74% · FY2026 (2026-10-31) 5.13%",
+      "references": [
+        {
+          "title": "HP Inc. FY2025 Form 10-K",
+          "locator": "income",
+          "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721725000071/hpq-20251031.htm#i1c2325f687ff4822b85707611093f93f_94"
+        },
+        {
+          "title": "HP Inc. FY2026 Form 10-K",
+          "locator": "income",
+          "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721726000057/hpq-20261031.htm#i1a17ed26632841f8b12a2e0c746799d6_94"
+        }
+      ]
+    }
+  ],
+  "caveat": "Fiscal-year labels are issuer-specific. Values use the original reported periods.",
+  "citations": [
+    "trend-Lenovo-revenue",
+    "trend-Lenovo-operating_margin",
+    "trend-Dell-revenue",
+    "trend-Dell-operating_margin",
+    "trend-HP Inc.-revenue",
+    "trend-HP Inc.-operating_margin"
+  ],
+  "takeaway": "",
+  "issues": [],
+  "elapsed_seconds": 10.946,
+  "status": "Draft",
+  "review_note": null,
+  "reviewed_at": null
+}

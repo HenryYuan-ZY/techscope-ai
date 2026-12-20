@@ -1,0 +1,166 @@
+{
+  "id": "685cfef401384feeb57890e3bddd8c34",
+  "created_at": "2026-12-20T14:46:16+00:00",
+  "parent_id": null,
+  "question": "Why did Lenovo revenue grow faster but have lower operating margin than Dell and HP in FY2026?",
+  "companies": [
+    "Lenovo",
+    "Dell",
+    "HP Inc."
+  ],
+  "fy": 2026,
+  "mode": "rules",
+  "model": null,
+  "prompt_version": null,
+  "model_settings": null,
+  "evidence_sha256": "6647d88050f414aa0cb3358bcb644f806fdbd7ff208fc2f4ddc52680890c234c",
+  "evidence": [
+    {
+      "id": "growth-margin-Lenovo",
+      "company": "Lenovo",
+      "fy": 2026,
+      "topic": "finance",
+      "kind": "Calculation",
+      "text": "FY2026: revenue growth +20.26%, operating margin 3.93%.",
+      "references": [
+        {
+          "title": "Lenovo FY2025/26 Annual Results Announcement",
+          "locator": "income",
+          "url": "https://doc.irasia.com/listco/hk/lenovo/annual/2026/res.pdf#page=18"
+        }
+      ]
+    },
+    {
+      "id": "growth-margin-Dell",
+      "company": "Dell",
+      "fy": 2026,
+      "topic": "finance",
+      "kind": "Calculation",
+      "text": "FY2026: revenue growth +18.80%, operating margin 7.18%. Lenovo minus Dell: operating margin -3.25 pp = gross margin -4.58 pp less net operating expense burden -1.33 pp.",
+      "references": [
+        {
+          "title": "Dell FY2026 Form 10-K",
+          "locator": "income",
+          "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000008/dell-20260130.htm#ieecfa9cdffdd430cb1da4c02ab2461d3_31"
+        },
+        {
+          "title": "Lenovo FY2025/26 Annual Results Announcement",
+          "locator": "income",
+          "url": "https://doc.irasia.com/listco/hk/lenovo/annual/2026/res.pdf#page=18"
+        }
+      ]
+    },
+    {
+      "id": "growth-margin-HP Inc.",
+      "company": "HP Inc.",
+      "fy": 2026,
+      "topic": "finance",
+      "kind": "Calculation",
+      "text": "FY2026: revenue growth +9.46%, operating margin 5.13%. Lenovo minus HP Inc.: operating margin -1.21 pp = gross margin -3.74 pp less net operating expense burden -2.53 pp.",
+      "references": [
+        {
+          "title": "HP Inc. FY2026 Form 10-K",
+          "locator": "income",
+          "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721726000057/hpq-20261031.htm#i1a17ed26632841f8b12a2e0c746799d6_94"
+        },
+        {
+          "title": "Lenovo FY2025/26 Annual Results Announcement",
+          "locator": "income",
+          "url": "https://doc.irasia.com/listco/hk/lenovo/annual/2026/res.pdf#page=18"
+        }
+      ]
+    },
+    {
+      "id": "D26-ISG",
+      "company": "Dell",
+      "fy": 2026,
+      "topic": "driver",
+      "kind": "Management disclosure",
+      "text": "The increase in ISG net revenue was primarily driven by growth in our AI-optimized servers offerings and, to a lesser extent, our traditional servers and networking offerings.",
+      "references": [
+        {
+          "title": "Dell FY2026 Form 10-K",
+          "locator": "Item 7, Results of Operations",
+          "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000008/dell-20260130.htm#ieecfa9cdffdd430cb1da4c02ab2461d3_139",
+          "document_sha256": "5b23209fdb31b9906a6d8ee7bb5b656598207ce09415cb50784d4326e7dc7417",
+          "published": "2026-03-16",
+          "claim_type": "issuer commentary",
+          "update_status": "verified filing snapshot"
+        }
+      ]
+    },
+    {
+      "id": "H26-PS",
+      "company": "HP Inc.",
+      "fy": 2026,
+      "topic": "driver",
+      "kind": "Management disclosure",
+      "text": "Personal Systems net revenue increased 14.1% (increased 12.3% on a constant currency basis) in the fiscal year 2026, as compared to the prior-year period. The net revenue increase was primarily due to a 28.3% increase in average selling price (“ASPs”), partially offset by a 10.9% decrease in PC unit volume.",
+      "references": [
+        {
+          "title": "HP Inc. FY2026 Form 10-K",
+          "locator": "Item 7, Personal Systems",
+          "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721726000057/hpq-20261031.htm#i1a17ed26632841f8b12a2e0c746799d6_61",
+          "document_sha256": "15a2adbad1a6fd87a4eb41b147924ed792983de092d848ea50bba5ebebe46145",
+          "published": "2026-12-04",
+          "claim_type": "issuer commentary",
+          "update_status": "verified filing snapshot"
+        }
+      ]
+    },
+    {
+      "id": "L26-MIX",
+      "company": "Lenovo",
+      "fy": 2026,
+      "topic": "driver",
+      "kind": "Management disclosure",
+      "text": "When compared to last year, gross profit margin eroded by 0.7 percentage points to 15.4 percent mainly due to the change in product mix and the lower profitability in ISG business; profit attributable to equity holders for the year increased by US$528 million to approximately US$1,912 million.",
+      "references": [
+        {
+          "title": "Lenovo FY2025/26 Annual Results Announcement",
+          "locator": "Financial Review, PDF page 7",
+          "url": "https://doc.irasia.com/listco/hk/lenovo/annual/2026/res.pdf#page=7",
+          "document_sha256": "b37d106d62e479cae9765a8cf0e7bffa8bbf49e1e8b1c3c1d0be26d4df12e30c",
+          "published": "2026-05-22",
+          "claim_type": "issuer commentary",
+          "update_status": "verified filing snapshot"
+        }
+      ]
+    },
+    {
+      "id": "L26-PIPE",
+      "company": "Lenovo",
+      "fy": 2026,
+      "topic": "driver",
+      "kind": "Management disclosure",
+      "text": "Driven by strong AI momentum across both CSP and Enterprise&SMB, full-year AI server revenue delivered high-double-digit year-on-year growth, with the AI server pipeline expanding to US$21 billion exiting the year.",
+      "references": [
+        {
+          "title": "Lenovo FY2025/26 Annual Results Announcement",
+          "locator": "Infrastructure Solutions Group, PDF page 4",
+          "url": "https://doc.irasia.com/listco/hk/lenovo/annual/2026/res.pdf#page=4",
+          "document_sha256": "b37d106d62e479cae9765a8cf0e7bffa8bbf49e1e8b1c3c1d0be26d4df12e30c",
+          "published": "2026-05-22",
+          "claim_type": "historical and pipeline commentary",
+          "update_status": "verified filing snapshot"
+        }
+      ]
+    }
+  ],
+  "caveat": "The margin bridge is an accounting decomposition. Lenovo management attributes its own gross-margin change to mix and ISG profitability. The source set does not establish the causes of the gap versus either peer.",
+  "citations": [
+    "growth-margin-Lenovo",
+    "growth-margin-Dell",
+    "growth-margin-HP Inc.",
+    "D26-ISG",
+    "H26-PS",
+    "L26-MIX",
+    "L26-PIPE"
+  ],
+  "takeaway": "",
+  "issues": [],
+  "elapsed_seconds": 0.0,
+  "status": "Draft",
+  "review_note": null,
+  "reviewed_at": null
+}

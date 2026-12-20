@@ -1,0 +1,46 @@
+test_correct_asset_is_saved_and_bad_existing_copy_replaced (test_local_tools.LocalToolsTests.test_correct_asset_is_saved_and_bad_existing_copy_replaced) ... Replacing the invalid cached copy of fixture.gguf after verification.
+Downloading fixture.gguf from file:///tmp/tmpbvu1byhw/source
+SHA-256 verified: fixture.gguf
+ok
+test_mismatched_download_is_not_promoted (test_local_tools.LocalToolsTests.test_mismatched_download_is_not_promoted) ... Downloading fixture.gguf from file:///tmp/tmpxa7qkvr3/source
+ok
+test_occupied_port_is_rejected (test_local_tools.LocalToolsTests.test_occupied_port_is_rejected) ... ok
+test_all_metrics_render (test_mvp.AppTests.test_all_metrics_render) ... 2026-12-20 22:48:19.397 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_default_dashboard_and_controls (test_mvp.AppTests.test_default_dashboard_and_controls) ... 2026-12-20 22:48:23.584 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_scoreboard_keeps_amounts_and_percentages_numeric (test_mvp.AppTests.test_scoreboard_keeps_amounts_and_percentages_numeric) ... 2026-12-20 22:48:24.667 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_all_group_metrics_against_decimal_reference (test_mvp.DataTests.test_all_group_metrics_against_decimal_reference) ... ok
+test_all_segment_metrics_against_decimal_reference (test_mvp.DataTests.test_all_segment_metrics_against_decimal_reference) ... ok
+test_bad_revenue_fails_reporting_check (test_mvp.DataTests.test_bad_revenue_fails_reporting_check) ... ok
+test_brief_references_current_and_prior_disclosures (test_mvp.DataTests.test_brief_references_current_and_prior_disclosures) ... ok
+test_incomplete_fiscal_year_fails_check (test_mvp.DataTests.test_incomplete_fiscal_year_fails_check) ... ok
+test_independent_cross_checks (test_mvp.DataTests.test_independent_cross_checks) ... ok
+test_missing_reference_fails_check (test_mvp.DataTests.test_missing_reference_fails_check) ... ok
+test_nonfinite_input_fails_check (test_mvp.DataTests.test_nonfinite_input_fails_check) ... ok
+test_segment_recast_and_zero_prior_denominator (test_mvp.DataTests.test_segment_recast_and_zero_prior_denominator) ... ok
+test_snapshot_reconciles (test_mvp.DataTests.test_snapshot_reconciles) ... ok
+test_bridges_reconcile_and_trend_scopes (test_quality.QualityTests.test_bridges_reconcile_and_trend_scopes) ... ok
+test_libreoffice_renders_signed_native_label (test_quality.QualityTests.test_libreoffice_renders_signed_native_label) ... ok
+test_negative_ooxml_and_workbook (test_quality.QualityTests.test_negative_ooxml_and_workbook) ... ok
+test_nm_keeps_raw_margin_and_classifies_missing_and_zero (test_quality.QualityTests.test_nm_keeps_raw_margin_and_classifies_missing_and_zero) ... ok
+test_offline_model_missing_source_and_rejected_status (test_quality.QualityTests.test_offline_model_missing_source_and_rejected_status) ... ok
+test_reuse_healthy_services_and_protect_foreign_port (test_reporting.CompatibilityTests.test_reuse_healthy_services_and_protect_foreign_port) ... ok
+test_streamlit_response_order (test_reporting.CompatibilityTests.test_streamlit_response_order) ... ok
+test_ai_review_gate_and_sqlite_compatibility (test_reporting.ReportTests.test_ai_review_gate_and_sqlite_compatibility) ... ok
+test_pdf_and_native_pptx (test_reporting.ReportTests.test_pdf_and_native_pptx) ... ok
+test_values_traceability_and_caveats (test_reporting.ReportTests.test_values_traceability_and_caveats) ... ok
+test_bilingual_financial_question_and_prior_year_scope (test_research.ResearchTests.test_bilingual_financial_question_and_prior_year_scope) ... ok
+test_dell_driver_question_gets_management_and_calculated_facts (test_research.ResearchTests.test_dell_driver_question_gets_management_and_calculated_facts) ... ok
+test_extractor_stops_when_official_layout_changes (test_research.ResearchTests.test_extractor_stops_when_official_layout_changes) ... ok
+test_failed_reference_duplicate_number_and_peer_omission_checks (test_research.ResearchTests.test_failed_reference_duplicate_number_and_peer_omission_checks) ... ok
+test_model_error_logged_and_rule_mode_never_calls_model (test_research.ResearchTests.test_model_error_logged_and_rule_mode_never_calls_model) ... ok
+test_persistence_review_policy_and_replay (test_research.ResearchTests.test_persistence_review_policy_and_replay) ... ok
+test_scope_mismatch_and_unsupported_questions_are_blocked (test_research.ResearchTests.test_scope_mismatch_and_unsupported_questions_are_blocked) ... ok
+test_snapshot_contains_traceable_narrative_and_checked_financials (test_research.ResearchTests.test_snapshot_contains_traceable_narrative_and_checked_financials) ... ok
+
+----------------------------------------------------------------------
+Ran 34 tests in 8.328s
+
+OK

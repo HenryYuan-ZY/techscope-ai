@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TechScope AI | Strategy research portfolio</title>
+<style>
+:root{--navy:#172b46;--blue:#174aa2;--ink:#314963;--line:#d5e1ef;--muted:#f0f5fb}
+*{box-sizing:border-box}body{margin:0;color:var(--navy);background:#fff;font:16px/1.65 system-ui,sans-serif}header{background:#101f3a;color:white;padding:52px 28px 42px}main,.frame{max-width:1120px;margin:auto}main{padding:8px 28px 56px}h1{font-size:clamp(2.6rem,6vw,4.6rem);line-height:1.03;margin:.35rem 0 1rem;letter-spacing:-.055em}header p{max-width:650px;color:#d5e4ff}small{color:inherit}a{color:var(--blue);text-underline-offset:3px}header a{color:#e3eeff}header nav{display:flex;gap:20px;flex-wrap:wrap}section{margin-top:36px}h2{letter-spacing:-.027em;line-height:1.25}.cards,.pictures,.diagrams{display:grid;gap:18px;grid-template-columns:repeat(2,minmax(0,1fr))}.card,figure{border:1px solid var(--line);margin:0;border-radius:10px;overflow:hidden}.card{padding:18px;background:var(--muted)}img{display:block;width:100%;height:auto}figure img{object-fit:contain}figcaption{padding:11px 14px}table{width:100%;border-collapse:collapse}th,td{padding:10px;border-bottom:1px solid var(--line);text-align:left}.caption,footer{color:var(--ink);font-size:.9rem}footer{border-top:1px solid var(--line);margin-top:36px;padding-top:16px}@media(max-width:680px){.cards,.pictures,.diagrams{grid-template-columns:1fr}main{padding:6px 20px 38px}}
+</style>
+</head>
+<body>
+<header><div class="frame">
+<small>Strategy research portfolio · v1.0.0</small>
+<h1>TechScope AI</h1>
+<p>Trace the gap between reported growth and profitability, from peer benchmarks to source-checked executive materials.</p>
+<nav aria-label="Downloads">
+<a href="../../output/pdf/techscope-one-pager.pdf">Project one-pager</a>
+<a href="../../output/pdf/techscope-lenovo-fy2026.pdf">Lenovo report</a>
+<a href="../../output/pptx/techscope-lenovo-fy2026.pptx">Editable PowerPoint</a>
+</nav></div></header>
+<main>
+<section><h2>Lenovo FY2026 grew fastest in the sample and trailed on operating margin</h2>
+<table><thead><tr><th>Issuer</th><th>Fiscal year end</th><th>Revenue growth</th><th>Operating margin</th></tr></thead><tbody>
+<tr><th>Lenovo</th><td>Mar 31, 2026</td><td>20.26%</td><td>3.93%</td></tr>
+<tr><th>Dell</th><td>Jan 30, 2026</td><td>18.80%</td><td>7.18%</td></tr>
+<tr><th>HP Inc.</th><td>Oct 31, 2026</td><td>9.46%</td><td>5.13%</td></tr>
+</tbody></table>
+<p>IDG provided USD 8.40bn of the growth. ISG grew 32.12% with a 0.38% margin. That makes infrastructure conversion and service attachment useful follow-up questions. Differences in fiscal timing and disclosures limit peer causal comparisons. <a href="../../output/pdf/techscope-lenovo-fy2026.pdf">See the bridge and official citations</a>.</p></section>
+<section><h2>Recorded workflow</h2><p class="caption">This portfolio is a static record. The screenshots show a working local application.</p>
+<div class="pictures">
+<figure><a href="screenshots/01-executive-dashboard.png"><img src="screenshots/01-executive-dashboard.png" alt="Revenue growth dashboard" loading="lazy"></a><figcaption>Executive Dashboard</figcaption></figure>
+<figure><a href="screenshots/02-competitive-benchmarking.png"><img src="screenshots/02-competitive-benchmarking.png" alt="Segment benchmarking table" loading="lazy"></a><figcaption>Competitive Benchmarking</figcaption></figure>
+<figure><a href="screenshots/03-research-workflow.png"><img src="screenshots/03-research-workflow.png" alt="Data quality and research workflow" loading="lazy"></a><figcaption>Research Workflow</figcaption></figure>
+<figure><a href="screenshots/04-sources-methodology.png"><img src="screenshots/04-sources-methodology.png" alt="Sources and methods workbench" loading="lazy"></a><figcaption>Sources &amp; Methodology</figcaption></figure>
+<figure><a href="screenshots/05-local-ai-answer.png"><img src="screenshots/05-local-ai-answer.png" alt="Historical Qwen result with citations" loading="lazy"></a><figcaption>AI Research · historical local Qwen capture</figcaption></figure>
+<figure><a href="screenshots/06-executive-reporting.png"><img src="screenshots/06-executive-reporting.png" alt="Executive report preview and download controls" loading="lazy"></a><figcaption>Executive Reporting</figcaption></figure>
+</div></section>
+<section><h2>How conclusions are checked</h2><div class="cards">
+<div class="card"><strong>Deterministic financials</strong><p>Python calculates the ratios and reconciles segment revenue. Report snapshots preserve the numbers, filing locations and limitations.</p></div>
+<div class="card"><strong>Saved Dell model example</strong><p>A historical Qwen run summarized AI-optimized servers and commercial offerings from Dell's FY2026 filing. A reviewer checked Item 7 and the cited evidence.</p><a href="dell-local-qa.json">Open the annotated QA record</a></div>
+</div><div class="diagrams" style="margin-top:18px">
+<figure><img src="architecture.svg" alt="System architecture" loading="lazy"><figcaption>System architecture</figcaption></figure>
+<figure><img src="research-workflow.svg" alt="Evidence gathering, calculation, review and export workflow" loading="lazy"><figcaption>Research workflow</figcaption></figure>
+</div></section>
+<footer>Independent portfolio project. Public source repository and interactive hosting are pending approval.</footer>
+</main></body></html>

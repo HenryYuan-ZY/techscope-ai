@@ -1,0 +1,20 @@
+.venv/
+.research/
+__pycache__/
+.pytest_cache/
+.env
+.env.*
+.streamlit/secrets.toml
+
+.research_runs/
+
+# Local research, downloaded models, build outputs and credentials
+*.sqlite
+*.sqlite3
+*.sqlite3-*
+*.db
+*.gguf
+.venv*/
+dist/
+build/
+*.bundle
